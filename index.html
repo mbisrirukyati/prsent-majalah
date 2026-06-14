@@ -1,128 +1,1164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" class="scroll-smooth">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nexus Digital Mag | Distraksi & Multitasking</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .glass {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(15px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-        .gradient-text {
-            background: linear-gradient(90deg, #38bdf8, #818cf8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        article p {
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-            color: #94a3b8;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Digital Mag</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glass {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    article p {
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+      color: #94a3b8;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
 </head>
+
 <body class="bg-slate-950 text-slate-100 font-sans selection:bg-indigo-500">
+  <nav id="navbar" class="fixed w-full z-50 glass top-0 hidden">
+    <div class="container mx-auto px-6 py-4">
 
-    <nav class="fixed w-full z-50 glass top-0">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <h1 class="text-2xl font-black tracking-tighter text-white">NEXUS<span class="text-indigo-500">MAG</span></h1>
-            <ul class="flex space-x-6 font-medium text-xs md:text-sm tracking-widest uppercase">
-                <li><a href="#home" class="hover:text-indigo-400 transition">Beranda</a></li>
-                <li><a href="#editorial" class="hover:text-indigo-400 transition">Editorial</a></li>
-                <li><a href="#artikel-utama" class="hover:text-indigo-400 transition">Artikel</a></li>
-                <li><a href="#profil" class="hover:text-indigo-400 transition">Tim</a></li>
-            </ul>
+      <div class="flex justify-between items-center">
+
+        <h1 class="text-2xl font-black tracking-tighter text-white">
+          NEXUS<span class="text-indigo-500">MAG</span>
+        </h1>
+
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex space-x-6 font-medium text-xs md:text-sm tracking-widest uppercase">
+          <li><a href="#" id="menuHome" class="hover:text-indigo-400 transition">Beranda</a></li>
+          <li><a href="#editorial" class="hover:text-indigo-400 transition">Editorial</a></li>
+          <li><a href="#artikel-utama" class="hover:text-indigo-400 transition">Artikel</a></li>
+          <li><a href="#feature" class="hover:text-indigo-400 transition">Feature</a></li>
+          <li><a href="#profil" class="hover:text-indigo-400 transition">Tim</a></li>
+        </ul>
+
+        <!-- Hamburger Button -->
+        <button id="hamburgerBtn" class="md:hidden flex flex-col gap-1.5 p-2">
+          <span class="w-6 h-0.5 bg-white"></span>
+          <span class="w-6 h-0.5 bg-white"></span>
+          <span class="w-6 h-0.5 bg-white"></span>
+        </button>
+
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 border-t border-slate-800">
+
+        <ul class="flex flex-col gap-4 pt-4 text-sm uppercase tracking-widest">
+
+          <li>
+            <a href="#" id="menuHomeMobile" class="hover:text-indigo-400 transition block">
+              Beranda
+            </a>
+          </li>
+
+          <li>
+            <a href="#editorial" class="hover:text-indigo-400 transition block mobile-link">
+              Editorial
+            </a>
+          </li>
+
+          <li>
+            <a href="#artikel-utama" class="hover:text-indigo-400 transition block mobile-link">
+              Artikel
+            </a>
+          </li>
+
+          <li>
+            <a href="#feature" class="hover:text-indigo-400 transition block mobile-link">
+              Feature
+            </a>
+          </li>
+
+          <li>
+            <a href="#profil" class="hover:text-indigo-400 transition block mobile-link">
+              Tim
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+  </nav>
+
+  <header id="coverPage" class="min-h-screen flex flex-col justify-center items-center text-center p-6">
+    <div class="max-w-4xl">
+      <span class="text-indigo-500 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">
+        Edisi 02 - Fokus Digital
+      </span>
+
+      <h2 class="text-5xl md:text-8xl font-black mb-6 leading-tight">
+        E-Wallet
+        <span class="gradient-text">Transaksi Digital</span>
+      </h2>
+
+      <p class="text-slate-400 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+        Penggunaan E-Wallet di Kalangan Mahasiswa: Kemudahan Finansial atau Pemicu Boros?
+      </p>
+
+      <button id="btnBaca" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 transition-all rounded-full font-bold">
+        BACA EDISI INI
+      </button>
+    </div>
+  </header>
+
+  <main id="magazineContent" class="container mx-auto px-6 py-20 hidden">
+    <section id="editorial" class="mb-24 max-w-4xl mx-auto">
+      <div class="glass p-8 md:p-16 rounded-3xl">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xl mb-4 block">Editorial</span>
+        <div class="prose prose-invert prose-lg">
+          <div
+            class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
+            <p>
+              Perkembangan teknologi digital telah membawa perubahan besar dalam berbagai aspek kehidupan masyarakat,
+              termasuk dalam cara bertransaksi sehari-hari. Di tengah pesatnya perkembangan teknologi tersebut,
+              kehadiran
+              e-wallet atau dompet digital menjadi salah satu inovasi yang paling banyak digunakan, terutama oleh
+              generasi
+              muda dan mahasiswa. Kini, aktivitas pembayaran tidak lagi bergantung pada uang tunai karena hampir semua
+              kebutuhan dapat dipenuhi hanya melalui smartphone yang selalu berada dalam genggaman.
+            </p>
+            <p>
+              Mahasiswa menjadi salah satu kelompok yang paling cepat beradaptasi dengan penggunaan e-wallet. Mulai dari
+              membeli makanan di kantin, membayar transportasi online, membeli pulsa dan paket data, hingga berbelanja
+              kebutuhan kuliah di marketplace, semuanya dapat dilakukan dengan lebih praktis menggunakan dompet digital.
+              Berbagai fitur yang ditawarkan, seperti pembayaran instan, transfer dana, riwayat transaksi, hingga promo
+              dan cashback, membuat e-wallet semakin diminati oleh kalangan mahasiswa yang menginginkan kecepatan dan
+              kemudahan dalam beraktivitas.
+            </p>
+            <p>
+              Tidak dapat dipungkiri bahwa e-wallet memberikan banyak manfaat. Proses transaksi menjadi lebih cepat,
+              efisien, dan aman karena pengguna tidak perlu membawa uang tunai dalam jumlah besar. Selain itu,
+              penggunaan
+              dompet digital juga membantu masyarakat beradaptasi dengan sistem pembayaran modern yang semakin
+              berkembang.
+              Dalam situasi tertentu, e-wallet bahkan dapat membantu mahasiswa mengatur pengeluaran melalui fitur
+              pencatatan transaksi yang tersedia pada aplikasi.
+            </p>
+            <p>
+              Namun, di balik berbagai kemudahan tersebut, muncul persoalan baru yang patut diperhatikan, yaitu
+              meningkatnya perilaku konsumtif di kalangan mahasiswa. Kemudahan pembayaran sering kali membuat pengguna
+              kurang menyadari jumlah uang yang telah dikeluarkan. Berbagai promo, diskon, cashback, dan penawaran
+              menarik
+              yang terus muncul dapat mendorong seseorang untuk melakukan pembelian yang sebenarnya tidak terlalu
+              dibutuhkan. Akibatnya, pengeluaran menjadi lebih besar dibandingkan ketika menggunakan uang tunai secara
+              langsung.
+            </p>
+            <p>
+              Fenomena ini menjadi tantangan tersendiri bagi mahasiswa yang sebagian besar masih bergantung pada uang
+              saku
+              dari orang tua atau memiliki sumber pendapatan yang terbatas. Tanpa kemampuan mengelola keuangan yang
+              baik,
+              penggunaan e-wallet berpotensi memicu kebiasaan boros dan konsumtif. Banyak mahasiswa yang tergoda untuk
+              berbelanja karena adanya promo sesaat, bukan berdasarkan kebutuhan yang sebenarnya. Jika kondisi ini
+              berlangsung terus-menerus, maka dapat berdampak pada kesehatan finansial mahasiswa di masa depan.
+            </p>
+            <p>
+              Di sisi lain, e-wallet bukanlah penyebab utama munculnya perilaku boros. Teknologi pada dasarnya hanyalah
+              alat yang memberikan kemudahan kepada penggunanya. Dampak yang ditimbulkan sangat bergantung pada
+              bagaimana
+              seseorang memanfaatkan teknologi tersebut. Mahasiswa yang memiliki literasi keuangan yang baik cenderung
+              mampu menggunakan e-wallet secara bijak sebagai sarana transaksi yang praktis tanpa terjebak dalam
+              perilaku
+              konsumtif.
+            </p>
+            <p>
+              Melalui majalah online edisi ini, kami mengangkat tema “Penggunaan E-Wallet di Kalangan Mahasiswa:
+              Kemudahan
+              Finansial atau Pemicu Boros?” sebagai bentuk perhatian terhadap fenomena yang semakin dekat dengan
+              kehidupan
+              mahasiswa saat ini. Kami berharap pembahasan yang disajikan dapat memberikan wawasan, mendorong kesadaran
+              akan pentingnya pengelolaan keuangan, serta mengajak mahasiswa untuk memanfaatkan teknologi secara cerdas
+              dan bertanggung jawab. Dengan demikian, e-wallet dapat menjadi alat yang mendukung produktivitas dan
+              efisiensi, bukan justru menjadi pemicu masalah finansial di kalangan generasi muda.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+            <button
+              class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+              Baca Selengkapnya
+            </button>
+          </div>
         </div>
-    </nav>
+      </div>
+    </section>
 
-    <header id="home" class="min-h-screen flex flex-col justify-center items-center text-center p-6 pt-20">
-        <div class="max-w-4xl">
-            <span class="text-indigo-500 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Edisi 02 - Fokus Digital</span>
-            <h2 class="text-5xl md:text-8xl font-black mb-6 leading-tight">DISTRAKSI & <span class="gradient-text">MULTITASKING</span></h2>
-            <p class="text-slate-400 text-lg md:text-xl mb-8 max-w-2xl mx-auto">Tantangan fokus mahasiswa di era teknologi. Apakah kita benar-benar produktif, atau sekadar sibuk?</p>
-            <a href="#editorial" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 transition-all rounded-full font-bold shadow-[0_0_20px_rgba(79,70,229,0.3)]">BACA EDISI INI</a>
+    <section id="artikel-utama" class="mb-24 max-w-6xl mx-auto">
+
+      <div class="text-center mb-12">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
+          Artikel Pilihan
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-black">
+          Baca Artikel Lengkap
+        </h2>
+
+        <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+          Jelajahi artikel menarik seputar penggunaan e-wallet,
+          perilaku konsumsi, dan transformasi transaksi di kalangan mahasiswa.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- CARD 1 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200"
+            class="w-full h-56 object-cover" alt="Distraksi Digital">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              ARTIKEL UTAMA 1
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              Pengaruh Penggunaan Dompet Digital (ShopeePay) terhadap Perilaku Konsumsi Mahasiswa
+            </h3>
+            <div class="relative">
+
+              <!-- Artikel -->
+              <div id="artikelWrapper" class="overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Perkembangan teknologi digital telah membawa perubahan besar dalam berbagai aspek kehidupan
+                  masyarakat,
+                  termasuk dalam sistem pembayaran. Jika sebelumnya transaksi dilakukan secara tunai, kini masyarakat
+                  semakin terbiasa menggunakan metode pembayaran digital yang lebih praktis dan efisien. Salah satu
+                  inovasi
+                  yang berkembang pesat adalah dompet digital atau e-wallet. Di Indonesia, berbagai layanan e-wallet
+                  seperti
+                  ShopeePay, DANA, OVO, dan GoPay telah menjadi bagian dari kehidupan sehari-hari masyarakat, khususnya
+                  generasi muda dan mahasiswa.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Mahasiswa merupakan kelompok yang sangat dekat dengan perkembangan teknologi. Aktivitas perkuliahan,
+                  komunikasi, hingga transaksi keuangan kini banyak dilakukan melalui smartphone. Kondisi tersebut
+                  membuat
+                  penggunaan dompet digital semakin meningkat di kalangan mahasiswa. Salah satu layanan yang banyak
+                  digunakan adalah ShopeePay karena menawarkan kemudahan transaksi, keamanan, serta berbagai program
+                  promosi
+                  yang menarik.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Menurut penelitian Nurhayani, Anindito, dan Edy (2024), penggunaan ShopeePay memberikan pengaruh
+                  terhadap
+                  perilaku konsumsi mahasiswa. Penelitian yang dilakukan pada mahasiswa Fakultas Ekonomi dan Bisnis
+                  Universitas Jambi tersebut bertujuan untuk menganalisis bagaimana faktor promosi, kemudahan, keamanan,
+                  dan
+                  uang saku memengaruhi perilaku konsumsi mahasiswa dalam menggunakan ShopeePay sebagai alat pembayaran
+                  digital.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Hasil penelitian menunjukkan bahwa mayoritas pengguna ShopeePay adalah mahasiswa perempuan dengan
+                  rata-rata usia 22 tahun. Rata-rata uang saku responden mencapai Rp748.558 per bulan, sedangkan
+                  rata-rata
+                  pengeluaran menggunakan ShopeePay mencapai Rp297.596 per bulan.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu faktor utama yang memengaruhi penggunaan ShopeePay adalah kemudahan transaksi. Melalui
+                  aplikasi
+                  digital, mahasiswa dapat melakukan pembayaran hanya dengan beberapa langkah sederhana menggunakan
+                  smartphone.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Faktor keamanan juga menjadi alasan penting dalam penggunaan dompet digital. Pengguna merasa lebih
+                  aman
+                  karena transaksi dilengkapi dengan sistem verifikasi seperti PIN, kode OTP, serta perlindungan akun
+                  yang
+                  lebih baik.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Selain kemudahan dan keamanan, faktor uang saku juga berpengaruh terhadap perilaku konsumsi mahasiswa.
+                  Mahasiswa yang memiliki uang saku lebih besar cenderung lebih aktif menggunakan ShopeePay untuk
+                  berbagai
+                  kebutuhan.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Menariknya, penelitian tersebut menemukan bahwa promosi tidak memiliki pengaruh signifikan secara
+                  parsial
+                  terhadap perilaku konsumsi mahasiswa.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penggunaan ShopeePay juga mencerminkan perubahan perilaku konsumsi masyarakat di era digital.
+                  Mahasiswa
+                  kini lebih memilih metode pembayaran yang praktis, cepat, dan dapat digunakan kapan saja.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Di sisi lain, penggunaan dompet digital perlu disertai dengan pengelolaan keuangan yang baik.
+                  Kemudahan
+                  transaksi dapat mendorong perilaku konsumtif apabila pengguna tidak mampu mengontrol pengeluarannya.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Berdasarkan hasil penelitian tersebut, dapat disimpulkan bahwa penggunaan ShopeePay memiliki pengaruh
+                  terhadap perilaku konsumsi mahasiswa.
+                </p>
+
+                <div class="mt-10 border-t border-slate-700 pt-6">
+                  <h4 class="font-bold text-white mb-2">
+                    Referensi Utama
+                  </h4>
+
+                  <p class="text-slate-400 text-sm">
+                    Nurhayani, N., Anindito, R., & Edy, J. K. (2024).
+                    Pengaruh penggunaan dompet digital (ShopeePay) terhadap perilaku konsumsi mahasiswa.
+                    Jurnal Paradigma Ekonomika, 19(4), 982–995.
+                  </p>
+                </div>
+
+              </div>
+
+              <!-- Efek Fade -->
+              <div id="fadeOverlay"
+                class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+
+            </div>
+
+            <!-- Tombol -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+              <button id="btnReadMore"
+                class="w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
+
+              <a href="https://online-journal.unja.ac.id/paradigma/article/view/40522" target="_blank"
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto text-center px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+                Baca Artikel →
+              </a>
+
+            </div>
+          </div>
+
         </div>
-    </header>
 
-    <main class="container mx-auto px-6 py-20">
-        
-        <section id="editorial" class="mb-24 max-w-4xl mx-auto">
-            <div class="glass p-8 md:p-16 rounded-3xl">
-                <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">Editorial</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">Sibuk Bukan Berarti Produktif</h2>
-                <div class="prose prose-invert prose-lg">
-                    <p>Di era digital saat ini, teknologi telah menjadi bagian yang tidak terpisahkan dari kehidupan mahasiswa. Hampir setiap aktivitas akademik memanfaatkan perangkat digital, mulai dari mencari referensi, mengikuti perkuliahan daring, mengerjakan tugas, hingga berkomunikasi dengan dosen dan teman sekelas. Kemudahan akses informasi membuat proses belajar menjadi lebih cepat dan praktis dibandingkan sebelumnya. Namun, di balik berbagai manfaat tersebut, muncul tantangan baru yang sering kali tidak disadari, yaitu distraksi digital dan kebiasaan multitasking yang dapat mengganggu konsentrasi.</p>
-                    <p>Kesibukan sering dianggap sebagai tanda bahwa seseorang sedang produktif. Tidak sedikit mahasiswa yang merasa telah memanfaatkan waktunya dengan baik karena mampu membuka banyak tab browser sekaligus, membalas pesan saat mengerjakan tugas, mendengarkan musik sambil belajar, atau berpindah-pindah antara aplikasi dalam waktu singkat. Aktivitas seperti ini terlihat efisien dan modern, tetapi kenyataannya tidak selalu menghasilkan kinerja yang lebih baik.</p>
+        <!-- CARD 2 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200" class="w-full h-56 object-cover"
+            alt="Mobile Banking">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              ARTIKEL UTAMA 2
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              Efektivitas Penggunaan E-Wallet di Kalangan Mahasiswa dalam Menentukan Keputusan Pembelian
+            </h3>
+
+            <div class="relative">
+
+              <!-- Artikel -->
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Perkembangan teknologi digital telah mengubah berbagai aspek kehidupan masyarakat, termasuk cara
+                  melakukan transaksi keuangan. Jika sebelumnya transaksi dilakukan secara tunai, kini masyarakat
+                  semakin terbiasa menggunakan metode pembayaran digital yang lebih praktis dan efisien.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu inovasi teknologi yang berkembang pesat adalah electronic wallet atau e-wallet. E-wallet
+                  merupakan layanan dompet digital yang memungkinkan pengguna menyimpan saldo elektronik dan melakukan
+                  berbagai transaksi secara cepat melalui perangkat smartphone.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Di Indonesia, penggunaan e-wallet mengalami peningkatan yang signifikan dalam beberapa tahun terakhir.
+                  Berbagai platform seperti DANA, GoPay, OVO, dan ShopeePay menawarkan kemudahan transaksi serta
+                  berbagai fitur menarik yang mampu menarik minat masyarakat.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Menurut penelitian Putri Nadhilah, Ridwan Indra Jatikusumo, dan Erwin Permana (2021), mahasiswa
+                  menjadi salah satu kelompok pengguna terbesar layanan e-wallet karena memiliki tingkat adaptasi yang
+                  tinggi terhadap perkembangan teknologi digital.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penggunaan e-wallet di kalangan mahasiswa tidak hanya memberikan kemudahan dalam bertransaksi, tetapi
+                  juga memengaruhi proses pengambilan keputusan pembelian. Sebelum membeli suatu produk atau jasa,
+                  mahasiswa biasanya mempertimbangkan berbagai faktor seperti harga, kualitas, kemudahan pembayaran,
+                  serta promo yang tersedia.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu alasan utama mahasiswa memilih menggunakan e-wallet adalah kemudahan dan kepraktisan yang
+                  ditawarkan. Dengan e-wallet, pengguna tidak perlu membawa uang tunai dalam jumlah besar saat melakukan
+                  transaksi.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Selain kemudahan penggunaan, faktor kenyamanan juga menjadi alasan penting dalam penggunaan e-wallet.
+                  Mahasiswa dapat melakukan berbagai transaksi kapan saja dan di mana saja selama memiliki akses
+                  internet.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penawaran promo dan cashback merupakan faktor yang sangat berpengaruh terhadap keputusan pembelian
+                  mahasiswa. Program cashback dan diskon sering kali menjadi pertimbangan utama mahasiswa dalam memilih
+                  metode pembayaran.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Dari perspektif perilaku konsumen, penggunaan e-wallet menunjukkan adanya perubahan pola konsumsi
+                  masyarakat digital. E-wallet memenuhi kebutuhan kemudahan, kecepatan, serta pengalaman pengguna yang
+                  lebih baik.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Meskipun demikian, penggunaan e-wallet juga memiliki beberapa tantangan. Salah satunya adalah
+                  kecenderungan pengguna menjadi lebih konsumtif akibat banyaknya promo dan kemudahan transaksi yang
+                  tersedia.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Berdasarkan penelitian tersebut, dapat disimpulkan bahwa penggunaan e-wallet di kalangan mahasiswa
+                  tergolong efektif dalam membantu proses pengambilan keputusan pembelian.
+                </p>
+
+                <div class="mt-10 border-t border-slate-700 pt-6">
+                  <h4 class="font-bold text-white mb-2">
+                    Referensi Utama
+                  </h4>
+
+                  <p class="text-slate-400 text-sm">
+                    Nadhilah, P., Jatikusumo, R. I., & Permana, E. (2021).
+                    Efektifitas penggunaan e-wallet di kalangan mahasiswa dalam proses menentukan keputusan pembelian.
+                    JEMMA (Journal of Economic, Management and Accounting), 4(2), 128–138.
+                  </p>
                 </div>
+
+              </div>
+
+              <!-- Fade -->
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+
             </div>
-        </section>
 
-        <section id="artikel-utama" class="mb-24 max-w-4xl mx-auto">
-            <div class="glass p-8 md:p-16 rounded-3xl">
-                <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">Fokus Utama</span>
-                <h2 class="text-3xl md:text-4xl font-black mb-8 leading-tight">Distraksi & Multitasking Digital: Tantangan Fokus Mahasiswa di Era Teknologi</h2>
-                <p>Selesainya ujian semester menjadi momen yang tepat untuk melakukan refleksi terhadap proses belajar yang telah dijalani mahasiswa selama beberapa bulan terakhir. Di tengah perkembangan teknologi yang begitu pesat, berbagai kemudahan hadir untuk mendukung kegiatan akademik. Kemajuan ini tentu diharapkan mampu meningkatkan kualitas pendidikan dan produktivitas belajar.</p>
-                
-                <h3 class="text-xl font-bold text-white mb-4 mt-8">Distraksi Digital yang Sulit Dihindari</h3>
-                <p>Gawai telah menjadi bagian tak terpisahkan dari kehidupan mahasiswa. Sayangnya, perangkat yang digunakan untuk belajar juga menjadi pintu masuk berbagai distraksi digital. Notifikasi dari media sosial, aplikasi pesan instan, hingga video pendek terus bersaing menarik perhatian. Fenomena ini semakin terlihat pada pembelajaran daring, di mana perhatian mahasiswa sering terbagi.</p>
+            <!-- Tombol -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
 
-                <h3 class="text-xl font-bold text-white mb-4 mt-8">Multitasking: Efisien atau Justru Merugikan?</h3>
-                <p>Di era digital, multitasking sering dianggap sebagai kemampuan yang menunjukkan produktivitas tinggi. Namun, berbagai penelitian menunjukkan bahwa otak manusia sebenarnya tidak dirancang untuk melakukan beberapa tugas kompleks secara bersamaan. Ketika seseorang berpindah-pindah fokus, otak memerlukan waktu untuk menyesuaikan diri, sehingga proses memahami materi menjadi lebih lambat dan kualitas pekerjaan menurun.</p>
+              <button
+                class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
 
-                <h3 class="text-xl font-bold text-white mb-4 mt-8">Kelelahan Digital dan Dampaknya</h3>
-                <p>Selain mengganggu konsentrasi, penggunaan teknologi yang berlebihan dapat menyebabkan kelelahan digital (digital fatigue). Kondisi ini terjadi ketika seseorang terlalu lama berinteraksi dengan layar. Dampaknya meliputi penurunan energi mental, stres akademik, hingga gangguan tidur.</p>
+              <a href="https://ojs.unanda.ac.id/index.php/jemma/article/view/725" target="_blank"
+                rel="noopener noreferrer"
+                class="w-full sm:w-auto text-center px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+                Baca Artikel →
+              </a>
 
-                <h3 class="text-xl font-bold text-white mb-4 mt-8">Bijak di Dunia Digital</h3>
-                <p>Teknologi bukanlah penyebab utama masalah, melainkan alat. Mahasiswa perlu memiliki kemampuan digital self-regulation, yaitu kemampuan mengatur penggunaan teknologi dan mengelola waktu layar. Fokus tetap menjadi kunci utama dalam proses belajar yang efektif.</p>
             </div>
-        </section>
 
-        <section id="feature" class="mb-24 max-w-4xl mx-auto">
-            <div class="glass p-8 md:p-12 rounded-3xl border-l-4 border-indigo-500">
-                <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">Feature Article</span>
-                <h2 class="text-2xl md:text-3xl font-black mb-6">Antara Tugas dan Notifikasi: Perjuangan Mahasiswa Menjaga Fokus</h2>
-                <p>Suasana perpustakaan tampak tenang. Seorang mahasiswa membuka laptop untuk menyelesaikan tugas. Namun, beberapa menit kemudian, sebuah notifikasi muncul. Awalnya ia hanya ingin memeriksa pesan sebentar, namun justru membawanya ke media sosial dan video pendek. Hampir satu jam berlalu tanpa kemajuan berarti.</p>
-                <p>Distraksi digital bukan hanya notifikasi; itu adalah tantangan besar di era yang serba terhubung. Kebiasaan multitasking seperti belajar sambil membuka media sosial sering kali dianggap sebagai skill produktif, padahal kenyataannya justru memecah konsentrasi.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="opini" class="mb-24 max-w-6xl mx-auto">
+
+      <div class="text-center mb-12">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
+          Opini Pilihan
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-black">
+          Baca Opini Lengkap
+        </h2>
+
+        <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+          Jelajahi opini menarik seputar penggunaan e-wallet,
+          perilaku konsumsi, dan transformasi transaksi di kalangan mahasiswa.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Card Opini 1  -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200"
+            class="w-full h-56 object-cover" alt="Opini E-Wallet">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              OPINI 1
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-6">
+              E-Wallet: Solusi Finansial atau Jebakan Konsumtif?
+            </h3>
+            <div class="relative">
+              <div
+                class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
+
+                <p>
+                  Perkembangan teknologi digital telah mengubah cara masyarakat melakukan transaksi keuangan. Salah satu
+                  inovasi yang paling banyak digunakan saat ini adalah e-wallet atau dompet digital. Kehadiran e-wallet
+                  seperti DANA, GoPay, OVO, dan ShopeePay menawarkan berbagai kemudahan yang membuat aktivitas
+                  pembayaran
+                  menjadi lebih cepat, praktis, dan efisien. Bagi mahasiswa yang hidup di tengah perkembangan teknologi,
+                  penggunaan e-wallet bahkan telah menjadi bagian dari gaya hidup sehari-hari.
+                </p>
+
+                <p>
+                  Sebagai mahasiswa, saya melihat penggunaan e-wallet memiliki banyak manfaat. Proses pembayaran menjadi
+                  lebih mudah karena tidak perlu membawa uang tunai dalam jumlah besar. Hanya dengan menggunakan
+                  smartphone, mahasiswa dapat membeli makanan, membayar transportasi online, berbelanja kebutuhan
+                  kuliah,
+                  hingga melakukan pembayaran tagihan. Kemudahan ini tentu sangat membantu aktivitas sehari-hari yang
+                  serba cepat.
+                </p>
+
+                <p>
+                  Selain kemudahan transaksi, e-wallet juga menawarkan berbagai program promosi yang menarik. Cashback,
+                  diskon, voucher belanja, dan potongan harga menjadi daya tarik utama yang membuat banyak mahasiswa
+                  memilih pembayaran digital dibandingkan pembayaran tunai. Tidak sedikit mahasiswa yang merasa dapat
+                  menghemat pengeluaran karena sering mendapatkan promo dari aplikasi e-wallet yang digunakan.
+                </p>
+
+                <p>
+                  Namun, di balik berbagai keuntungan tersebut, penggunaan e-wallet juga memiliki sisi lain yang perlu
+                  diperhatikan. Kemudahan transaksi yang ditawarkan sering kali membuat pengguna tidak menyadari jumlah
+                  uang yang telah dikeluarkan. Jika menggunakan uang tunai, seseorang dapat melihat secara langsung uang
+                  yang berkurang dari dompetnya. Sebaliknya, ketika menggunakan e-wallet, transaksi hanya dilakukan
+                  dengan
+                  beberapa sentuhan pada layar smartphone sehingga pengeluaran terasa lebih ringan meskipun jumlahnya
+                  cukup besar.
+                </p>
+
+                <p>
+                  Menurut saya, kondisi inilah yang menjadi salah satu penyebab meningkatnya perilaku konsumtif di
+                  kalangan mahasiswa. Banyak mahasiswa tergoda membeli barang yang sebenarnya tidak terlalu dibutuhkan
+                  hanya karena adanya promo atau cashback. Keputusan pembelian sering kali didasarkan pada keinginan
+                  memperoleh potongan harga, bukan pada kebutuhan yang sesungguhnya. Akibatnya, pengeluaran menjadi
+                  lebih
+                  besar dan sulit dikendalikan.
+                </p>
+
+                <p>
+                  Fenomena ini semakin terlihat dengan maraknya promosi yang dilakukan platform digital. Hampir setiap
+                  hari pengguna menerima notifikasi tentang diskon, cashback, atau penawaran khusus yang mendorong
+                  mereka
+                  untuk berbelanja. Strategi pemasaran seperti ini memang efektif untuk menarik minat konsumen, tetapi
+                  juga dapat memengaruhi pola konsumsi mahasiswa yang masih dalam tahap belajar mengelola keuangan.
+                </p>
+
+                <p>
+                  Meskipun demikian, saya tidak sepenuhnya menyalahkan teknologi e-wallet atas munculnya perilaku
+                  konsumtif. Teknologi pada dasarnya bersifat netral dan diciptakan untuk memberikan kemudahan kepada
+                  penggunanya. Permasalahan utama justru terletak pada bagaimana pengguna memanfaatkan teknologi
+                  tersebut.
+                  Mahasiswa yang memiliki kemampuan mengatur keuangan dengan baik akan tetap mampu mengontrol
+                  pengeluaran
+                  meskipun sering menggunakan e-wallet.
+                </p>
+
+                <p>
+                  Oleh karena itu, penting bagi mahasiswa untuk meningkatkan literasi keuangan. Pengguna perlu memahami
+                  perbedaan antara kebutuhan dan keinginan sebelum melakukan transaksi. Selain itu, fitur pencatatan
+                  transaksi yang tersedia pada aplikasi e-wallet sebaiknya dimanfaatkan untuk memantau pengeluaran
+                  secara
+                  berkala. Dengan demikian, mahasiswa dapat mengetahui ke mana uang mereka digunakan dan menghindari
+                  pemborosan yang tidak perlu.
+                </p>
+
+                <p>
+                  Pada akhirnya, e-wallet dapat menjadi solusi finansial yang sangat membantu jika digunakan secara
+                  bijak.
+                  Kemudahan, kecepatan, dan keamanan yang ditawarkan mampu mendukung aktivitas mahasiswa dalam kehidupan
+                  sehari-hari. Namun, tanpa pengelolaan keuangan yang baik, e-wallet juga dapat menjadi jebakan
+                  konsumtif
+                  yang membuat pengeluaran semakin tidak terkendali. Oleh karena itu, keseimbangan antara pemanfaatan
+                  teknologi dan kesadaran finansial menjadi kunci utama agar e-wallet memberikan manfaat yang maksimal
+                  bagi mahasiswa.
+                </p>
+
+              </div>
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
             </div>
-        </section>
 
-        <section id="profil" class="mb-20">
-            <h3 class="text-center text-sm font-bold uppercase tracking-widest text-slate-500 mb-12">Kru Redaksi</h3>
-            <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
-                <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-                    <div class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-indigo-300">01</div>
-                    <p class="font-bold text-sm">Muhammad Bisri Rukyati</p>
-                    <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">Chief Editor</p>
-                </div>
-                <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-                    <div class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-indigo-300">02</div>
-                    <p class="font-bold text-sm">Muhammad Aiman Najib</p>
-                    <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">Ketua</p>
-                </div>
-                <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-                    <div class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-indigo-300">03</div>
-                    <p class="font-bold text-sm">Tubagus</p>
-                    <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">Penulis</p>
-                </div>
-                <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-                    <div class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-indigo-300">04</div>
-                    <p class="font-bold text-sm">Azzakk</p>
-                    <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">Anggota</p>
-                </div>
-                <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-                    <div class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center font-bold text-indigo-300">05</div>
-                    <p class="font-bold text-sm">Bariq</p>
-                    <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">Design</p>
-                </div>
+            <!-- FOOTER -->
+            <div class="mt-10 border-t border-slate-700 pt-6">
+              <p class="text-slate-500 text-sm">
+                OPINI tentang dampak e-wallet terhadap perilaku konsumsi mahasiswa.
+              </p>
             </div>
-        </section>
-    </main>
 
-    <footer class="text-center py-12 border-t border-slate-800 text-slate-500">
-        <p>© 2026 Nexus Magazine Project. Akademik Digital.</p>
-    </footer>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
 
+              <button
+                class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
+
+            </div>
+
+          </div>
+        </div>
+        <!-- Card Opini 2 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200" class="w-full h-56 object-cover"
+            alt="Opini Digital Lifestyle">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              OPINI 2
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              E-Wallet sebagai Pendorong Gaya Hidup Digital Mahasiswa
+            </h3>
+
+            <div class="relative">
+
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Perkembangan teknologi digital telah menciptakan berbagai inovasi yang memudahkan kehidupan
+                  masyarakat, salah satunya adalah e-wallet atau dompet digital. Kehadiran layanan seperti ShopeePay,
+                  DANA, GoPay, dan OVO telah mengubah cara masyarakat melakukan transaksi sehari-hari. Di kalangan
+                  mahasiswa, penggunaan e-wallet bahkan sudah menjadi bagian dari aktivitas rutin yang sulit dipisahkan
+                  dari kehidupan kampus dan gaya hidup modern.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Menurut saya, penggunaan e-wallet merupakan bukti bahwa generasi muda mampu beradaptasi dengan
+                  perkembangan teknologi. Mahasiswa saat ini hidup dalam lingkungan yang serba digital, mulai dari
+                  proses belajar, komunikasi, hingga aktivitas ekonomi. Oleh karena itu, penggunaan dompet digital
+                  menjadi langkah yang wajar sebagai bentuk penyesuaian terhadap perkembangan zaman.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu manfaat terbesar e-wallet adalah kemudahan dalam melakukan transaksi. Mahasiswa tidak perlu
+                  lagi membawa uang tunai dalam jumlah banyak ketika pergi ke kampus atau beraktivitas di luar rumah.
+                  Seluruh pembayaran dapat dilakukan melalui smartphone hanya dalam hitungan detik. Kemudahan ini tentu
+                  memberikan kenyamanan yang sangat dibutuhkan oleh mahasiswa yang memiliki mobilitas tinggi dan
+                  aktivitas yang padat.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Selain itu, e-wallet juga membantu mempercepat proses transaksi. Saat membeli makanan di kantin,
+                  membayar transportasi online, atau berbelanja kebutuhan kuliah, mahasiswa cukup melakukan scan QRIS
+                  atau menggunakan saldo yang tersedia dalam aplikasi. Proses pembayaran menjadi lebih praktis dan
+                  efisien dibandingkan metode pembayaran tunai yang memerlukan uang pas atau proses pengembalian uang
+                  kembalian.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penggunaan e-wallet juga berperan dalam mendorong terbentuknya budaya cashless society atau masyarakat
+                  tanpa uang tunai. Menurut saya, budaya ini memiliki banyak keuntungan karena mampu meningkatkan
+                  efisiensi transaksi dan mengurangi risiko kehilangan uang fisik. Selain itu, transaksi digital juga
+                  lebih mudah dilacak sehingga pengguna dapat mengetahui riwayat pengeluaran mereka secara lebih
+                  teratur.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Keunggulan lain yang ditawarkan e-wallet adalah fitur pencatatan transaksi otomatis. Setiap pembelian
+                  yang dilakukan akan tercatat dalam aplikasi sehingga pengguna dapat memantau pengeluaran mereka dengan
+                  lebih mudah. Fitur ini sebenarnya sangat bermanfaat bagi mahasiswa yang sedang belajar mengelola
+                  keuangan pribadi. Dengan melihat riwayat transaksi, mahasiswa dapat mengevaluasi kebiasaan konsumsi
+                  mereka dan membuat perencanaan keuangan yang lebih baik.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Meskipun sering mendapat kritik karena dianggap mendorong perilaku konsumtif, saya berpendapat bahwa
+                  masalah tersebut tidak sepenuhnya disebabkan oleh e-wallet. Perilaku konsumtif dapat terjadi pada
+                  siapa saja, baik menggunakan uang tunai maupun pembayaran digital. Faktor yang lebih menentukan adalah
+                  kemampuan individu dalam mengontrol keuangan dan membedakan antara kebutuhan serta keinginan.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Bahkan, jika digunakan secara tepat, e-wallet justru dapat membantu mahasiswa menjadi lebih disiplin
+                  dalam mengatur pengeluaran. Beberapa aplikasi menyediakan fitur batas pengeluaran, laporan keuangan
+                  bulanan, hingga notifikasi transaksi yang membantu pengguna memantau kondisi keuangan mereka.
+                  Fitur-fitur tersebut dapat dimanfaatkan sebagai sarana edukasi keuangan bagi mahasiswa.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Di era digital saat ini, kemampuan menggunakan teknologi keuangan menjadi salah satu bentuk literasi
+                  yang penting dimiliki oleh generasi muda. Mahasiswa tidak hanya dituntut memahami cara menggunakan
+                  teknologi, tetapi juga mampu memanfaatkannya secara produktif dan bertanggung jawab. Penggunaan
+                  e-wallet dapat menjadi sarana untuk melatih kemampuan tersebut apabila digunakan secara bijaksana.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Pada akhirnya, saya memandang e-wallet bukan sekadar alat pembayaran digital, melainkan bagian dari
+                  transformasi teknologi yang membawa banyak manfaat bagi kehidupan mahasiswa. Kemudahan, efisiensi,
+                  keamanan, dan kemampuan mengelola transaksi secara digital menjadikan e-wallet sebagai inovasi yang
+                  relevan dengan kebutuhan generasi saat ini. Oleh karena itu, yang perlu ditingkatkan bukanlah
+                  pembatasan penggunaan e-wallet, melainkan kesadaran pengguna dalam mengelola keuangan agar teknologi
+                  tersebut dapat memberikan manfaat yang maksimal.
+                </p>
+              </div>
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+            </div>
+            <div class="mt-10 border-t border-slate-700 pt-6">
+              <p class="text-slate-500 text-sm">
+                OPINI tentang peran e-wallet dalam gaya hidup digital mahasiswa.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+            <button
+              class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+              Baca Selengkapnya
+            </button>
+          </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="feature" class="mb-24 max-w-4xl mx-auto">
+
+      <div class="glass p-8 md:p-12 rounded-3xl border-l-4 border-indigo-500">
+
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">
+          Feature Article
+        </span>
+
+        <h2 class="text-2xl md:text-3xl font-black mb-6">
+          E-Wallet dalam Kehidupan Mahasiswa: Praktis, Cepat, dan Sulit Dilepaskan
+        </h2>
+
+        <!-- CONTENT WRAPPER -->
+        <div class="relative">
+
+          <!-- TEXT -->
+          <div id="featureContent"
+            class="text-slate-400 space-y-5 leading-relaxed max-h-[320px] overflow-hidden transition-all duration-500">
+
+            <p>Sebagai mahasiswa semester dua, penggunaan e-wallet sudah menjadi bagian dari aktivitas sehari-hari saya.
+              Hampir setiap transaksi yang dilakukan menggunakan layanan pembayaran digital seperti GoPay, DANA, dan
+              ShopeePay. Mulai dari membeli makanan, membayar transportasi online, hingga berbelanja kebutuhan kuliah,
+              semuanya dapat dilakukan hanya melalui smartphone.</p>
+
+            <p>Perkembangan teknologi digital membuat cara bertransaksi masyarakat mengalami perubahan yang sangat
+              cepat. Jika beberapa tahun lalu uang tunai masih menjadi alat pembayaran utama, kini dompet digital mulai
+              mengambil peran tersebut. Di lingkungan kampus, penggunaan e-wallet bukan lagi hal yang asing. Banyak
+              mahasiswa lebih memilih pembayaran digital karena dianggap lebih praktis, aman, dan efisien.</p>
+
+            <p>Dalam aktivitas sehari-hari, saya sering menggunakan GoPay untuk membayar transportasi online atau
+              memesan makanan. Ketika sedang terburu-buru menuju kampus atau mengerjakan tugas, layanan tersebut sangat
+              membantu karena transaksi dapat dilakukan secara cepat tanpa harus menyiapkan uang tunai. Sementara itu,
+              DANA sering digunakan ketika bertransaksi menggunakan QRIS di kantin, minimarket, atau tempat fotokopi
+              yang berada di sekitar kampus.</p>
+
+            <p>ShopeePay menjadi aplikasi yang paling sering digunakan ketika berbelanja kebutuhan secara online. Banyak
+              promo dan cashback yang ditawarkan membuat aplikasi ini cukup menarik bagi mahasiswa yang ingin menghemat
+              pengeluaran. Tidak jarang saya memilih metode pembayaran tertentu karena adanya potongan harga yang lebih
+              besar dibandingkan metode pembayaran lainnya.</p>
+
+            <p>Kemudahan yang diberikan e-wallet memang memberikan banyak manfaat. Selain mempercepat proses transaksi,
+              pengguna juga dapat melihat riwayat pengeluaran secara otomatis melalui aplikasi. Fitur tersebut membantu
+              saya mengetahui jumlah uang yang telah digunakan dalam satu minggu maupun satu bulan. Dengan demikian,
+              pengelolaan keuangan menjadi lebih mudah dibandingkan harus mencatat pengeluaran secara manual.</p>
+
+            <p>Namun, penggunaan e-wallet juga memiliki tantangan tersendiri. Salah satu yang paling sering dirasakan
+              adalah munculnya keinginan untuk berbelanja karena adanya promo yang menarik. Notifikasi diskon, cashback,
+              dan voucher sering muncul hampir setiap hari. Tanpa disadari, hal tersebut dapat memengaruhi keputusan
+              pembelian dan membuat seseorang membeli barang yang sebenarnya tidak terlalu dibutuhkan.</p>
+
+            <p>Sebagai mahasiswa, saya menyadari bahwa kemudahan transaksi dapat menjadi keuntungan sekaligus tantangan.
+              Di satu sisi, e-wallet membantu aktivitas sehari-hari menjadi lebih praktis dan efisien. Di sisi lain,
+              pengguna harus memiliki kemampuan mengatur keuangan agar tidak terjebak dalam perilaku konsumtif. Oleh
+              karena itu, penting untuk tetap membedakan antara kebutuhan dan keinginan sebelum melakukan transaksi.</p>
+
+            <p>Kehadiran GoPay, DANA, dan ShopeePay menunjukkan bagaimana teknologi telah mengubah gaya hidup generasi
+              muda. Dompet digital tidak lagi sekadar alat pembayaran, tetapi telah menjadi bagian dari kehidupan
+              sehari-hari mahasiswa. Selama digunakan dengan bijak, e-wallet dapat memberikan banyak manfaat dalam
+              mendukung aktivitas akademik maupun kebutuhan pribadi.</p>
+
+            <p>Pada akhirnya, penggunaan e-wallet merupakan salah satu bentuk adaptasi terhadap perkembangan teknologi
+              digital. Kemudahan, kecepatan, dan efisiensi yang ditawarkan membuat layanan ini semakin diminati oleh
+              mahasiswa. Namun, kesadaran dalam mengelola keuangan tetap menjadi faktor utama agar teknologi tersebut
+              benar-benar memberikan manfaat dan tidak justru mendorong perilaku konsumtif.</p>
+
+          </div>
+
+          <!-- FADE -->
+          <div id="featureFade" class="h-32 -mt-32 bg-gradient-to-t from-slate-950 to-transparent pointer-events-none">
+          </div>
+
+        </div>
+
+        <!-- BUTTON -->
+        <div class="mt-6 text-center">
+
+          <button id="featureBtn" onclick="toggleFeature()"
+            class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+            Baca Selengkapnya
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="profil" class="mb-20">
+      <h3 class="text-center text-sm font-bold uppercase tracking-widest text-slate-500 mb-12">
+        Kru Redaksi
+      </h3>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+         <div
+  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+  <img
+    src="image1.jpeg"
+    alt="Profile"
+    class="w-full h-full object-cover rounded-full">
+</div>
+          <p class="font-bold text-sm">Muhammad Aiman Najib</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Pemimpin Redaksi
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+  <img
+    src="image2.jpeg"
+    alt="Profile"
+    class="w-full h-full object-cover rounded-full">
+</div>
+          <p class="font-bold text-sm">Muhammad Bisri Rukyati</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Design & Layout
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+         <div
+  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+  <img
+    src="image3.jpeg"
+    alt="Profile"
+    class="w-full h-full object-cover rounded-full">
+</div>
+          <p class="font-bold text-sm">Tubagus Sahrul Romadon</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Editor & Penulis
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+  <img
+    src="image4.jpeg"
+    alt="Profile"
+    class="w-full h-full object-cover rounded-full">
+</div>
+          <p class="font-bold text-sm">Bariq Byandra Bayusya</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Anggota
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+  <img
+    src="image5.jpeg"
+    alt="Profile"
+    class="w-full h-full object-cover rounded-full">
+</div>
+          <p class="font-bold text-sm">Azzaki Aulia Putra</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Anggota
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-12 border-t border-slate-800 text-slate-500">
+    <p>© 2026 Nexus Magazine Project. Akademik Digital.</p>
+  </footer>
+
+  <!-- Editorial -->
+  <script>
+    document.querySelectorAll(".btnReadMore").forEach((btn) => {
+      btn.addEventListener("click", function () {
+
+        const card = this.closest(".glass");
+        const content = card.querySelector(".artikelWrapper");
+        const fade = card.querySelector(".fadeOverlay");
+
+        const isCollapsed = content.classList.contains("max-h-[180px]")
+          || content.classList.contains("max-h-[350px]");
+
+        if (isCollapsed) {
+          content.classList.remove("max-h-[180px]", "max-h-[350px]");
+          content.classList.add("max-h-[2000px]");
+          if (fade) fade.style.display = "none";
+          this.innerText = "Tutup";
+        } else {
+          content.classList.add("max-h-[180px]");
+          content.classList.remove("max-h-[2000px]");
+          if (fade) fade.style.display = "block";
+          this.innerText = "Baca Selengkapnya";
+        }
+
+      });
+    });
+  </script>
+  <!-- End Editorial -->
+
+  <!-- Artikel 1 -->
+  <script>
+    const btnReadMore = document.getElementById("btnReadMore");
+    const artikelWrapper = document.getElementById("artikelWrapper");
+    const fadeOverlay = document.getElementById("fadeOverlay");
+
+    let expanded = false;
+
+    btnReadMore.addEventListener("click", () => {
+
+      expanded = !expanded;
+
+      if (expanded) {
+
+        artikelWrapper.classList.remove("max-h-[350px]");
+        fadeOverlay.classList.add("hidden");
+
+        btnReadMore.textContent =
+          "Tampilkan Lebih Sedikit";
+
+      } else {
+
+        artikelWrapper.classList.add("max-h-[350px]");
+        fadeOverlay.classList.remove("hidden");
+
+        btnReadMore.textContent =
+          "Baca Selengkapnya";
+
+        artikelWrapper.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }
+    });
+  </script>
+  <!-- End artikel 1 -->
+
+  <!-- Artikel 2 -->
+  <script>
+    document.querySelectorAll(".btnReadMore").forEach(button => {
+
+      button.addEventListener("click", () => {
+
+        const card = button.closest(".p-8");
+
+        const wrapper = card.querySelector(".artikelWrapper");
+        const overlay = card.querySelector(".fadeOverlay");
+
+        const expanded = !wrapper.classList.contains("max-h-[350px]");
+
+        if (expanded) {
+
+          wrapper.classList.add("max-h-[350px]");
+          overlay.classList.remove("hidden");
+          button.textContent = "Baca Selengkapnya";
+
+        } else {
+
+          wrapper.classList.remove("max-h-[350px]");
+          overlay.classList.add("hidden");
+          button.textContent = "Tampilkan Lebih Sedikit";
+
+        }
+      });
+    });
+  </script>
+  <!-- End Artikel 2 -->
+
+  <!-- opini 1 -->
+  <script>
+    document.querySelectorAll(".btnReadMore").forEach((btn) => {
+      btn.addEventListener("click", () => {
+
+        const card = btn.closest(".glass");
+        const wrapper = card.querySelector(".artikelWrapper");
+        const overlay = card.querySelector(".fadeOverlay");
+
+        const isCollapsed = wrapper.classList.contains("max-h-[160px]");
+
+        if (isCollapsed) {
+          // OPEN (EXPAND)
+          wrapper.classList.remove("max-h-[160px]");
+          wrapper.classList.add("max-h-[2000px]");
+
+          if (overlay) overlay.style.display = "none";
+
+          btn.innerText = "Tampilkan Lebih Sedikit";
+        } else {
+          // CLOSE (COLLAPSE)
+          wrapper.classList.remove("max-h-[2000px]");
+          wrapper.classList.add("max-h-[160px]");
+
+          if (overlay) overlay.style.display = "block";
+
+          btn.innerText = "Baca Selengkapnya";
+        }
+
+      });
+    });
+  </script>
+  <!-- end opini 1 -->
+
+  <!-- Homepage Baca disini -->
+  <script>
+    const btnBaca = document.getElementById("btnBaca");
+    const coverPage = document.getElementById("coverPage");
+    const magazineContent = document.getElementById("magazineContent");
+    const navbar = document.getElementById("navbar");
+    const menuHome = document.getElementById("menuHome");
+
+    btnBaca.addEventListener("click", () => {
+      coverPage.classList.add("hidden");
+      navbar.classList.remove("hidden");
+      magazineContent.classList.remove("hidden");
+      document.getElementById("editorial").scrollIntoView({
+        behavior: "smooth"
+      });
+
+    });
+
+    menuHome.addEventListener("click", (e) => {
+      e.preventDefault();
+      magazineContent.classList.add("hidden");
+      navbar.classList.add("hidden");
+      coverPage.classList.remove("hidden");
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
+  </script>
+  <!-- End Homepage Baca disini -->
+
+  <!-- Feature  -->
+  <script>
+    function toggleFeature() {
+      const content = document.getElementById("featureContent");
+      const fade = document.getElementById("featureFade");
+      const btn = document.getElementById("featureBtn");
+
+      const isCollapsed = content.classList.contains("max-h-[320px]");
+
+      if (isCollapsed) {
+        content.classList.remove("max-h-[320px]");
+        content.classList.add("max-h-[3000px]");
+        fade.style.display = "none";
+        btn.innerText = "Tutup";
+      } else {
+        content.classList.add("max-h-[320px]");
+        content.classList.remove("max-h-[3000px]");
+        fade.style.display = "block";
+        btn.innerText = "Baca Selengkapnya";
+      }
+    }
+  </script>
+  <!-- End Feature -->
+
+  <!-- Responsive Mobile -->
+  <script>
+    const hamburgerBtn = document.getElementById("hamburgerBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuHomeMobile = document.getElementById("menuHomeMobile");
+
+    hamburgerBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    document.querySelectorAll(".mobile-link").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+
+    menuHomeMobile.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      mobileMenu.classList.add("hidden");
+
+      magazineContent.classList.add("hidden");
+      navbar.classList.add("hidden");
+      coverPage.classList.remove("hidden");
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+  <!-- End Responsive Mobile -->
 </body>
+
 </html>
