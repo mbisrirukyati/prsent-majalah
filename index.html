@@ -55,11 +55,12 @@
 
         <!-- Desktop Menu -->
         <ul class="hidden md:flex space-x-6 font-medium text-xs md:text-sm tracking-widest uppercase">
-          <li><a href="#" id="menuHome" class="hover:text-indigo-400 transition">Beranda</a></li>
-          <li><a href="#editorial" class="hover:text-indigo-400 transition">Editorial</a></li>
-          <li><a href="#artikel-utama" class="hover:text-indigo-400 transition">Artikel</a></li>
-          <li><a href="#feature" class="hover:text-indigo-400 transition">Feature</a></li>
-          <li><a href="#profil" class="hover:text-indigo-400 transition">Tim</a></li>
+          <li><a href="#" id="menuHome">Beranda</a></li>
+
+          <li><a id="linkEditorial" href="#editorial1">Editorial</a></li>
+          <li><a id="linkArtikel" href="#artikel-utama1">Artikel</a></li>
+          <li><a id="linkFeature" href="#opini1">Rubrik</a></li>
+          <li><a id="linkTim" href="#profil1">Tim</a></li>
         </ul>
 
         <!-- Hamburger Button -->
@@ -83,25 +84,25 @@
           </li>
 
           <li>
-            <a href="#editorial" class="hover:text-indigo-400 transition block mobile-link">
+            <a id="linkEditorialMobile" href="#editorial1" class="hover:text-indigo-400 transition block mobile-link">
               Editorial
             </a>
           </li>
 
           <li>
-            <a href="#artikel-utama" class="hover:text-indigo-400 transition block mobile-link">
+            <a id="linkArtikelMobile" href="#artikel-utama1" class="hover:text-indigo-400 transition block mobile-link">
               Artikel
             </a>
           </li>
 
           <li>
-            <a href="#feature" class="hover:text-indigo-400 transition block mobile-link">
+            <a id="linkFeatureMobile" href="#opini1" class="hover:text-indigo-400 transition block mobile-link">
               Feature
             </a>
           </li>
 
           <li>
-            <a href="#profil" class="hover:text-indigo-400 transition block mobile-link">
+            <a id="linkTimMobile" href="#profil1" class="hover:text-indigo-400 transition block mobile-link">
               Tim
             </a>
           </li>
@@ -113,31 +114,755 @@
     </div>
   </nav>
 
-  <header id="coverPage" class="min-h-screen flex flex-col justify-center items-center text-center p-6">
-    <div class="max-w-4xl">
+  <header id="coverPage" class="min-h-screen flex items-center justify-center p-6">
+    <div class="max-w-6xl w-full text-center">
+
       <span class="text-indigo-500 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">
-        Edisi 02 - Fokus Digital
+        Nexus Magazine
       </span>
 
       <h2 class="text-5xl md:text-8xl font-black mb-6 leading-tight">
-        E-Wallet
-        <span class="gradient-text">Transaksi Digital</span>
+        Pilih
+        <span class="gradient-text">Edisi</span>
       </h2>
 
-      <p class="text-slate-400 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
-        Penggunaan E-Wallet di Kalangan Mahasiswa: Kemudahan Finansial atau Pemicu Boros?
+      <p class="text-slate-400 text-lg md:text-xl mb-12">
+        Majalah Digital Mahasiswa
       </p>
 
-      <button id="btnBaca" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 transition-all rounded-full font-bold">
-        BACA EDISI INI
-      </button>
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- EDISI 1 -->
+        <div class="glass rounded-3xl p-10 hover:-translate-y-2 transition-all duration-300 cursor-pointer"
+          id="btnEdisi1">
+
+          <span class="text-indigo-400 text-xs uppercase tracking-widest font-bold">
+            Edisi 01
+          </span>
+
+          <h3 class="text-3xl font-black mt-4 mb-4">
+            Gen Z &
+            Dunia Digital
+          </h3>
+
+          <p class="text-slate-400 mb-8">
+            Mengenal kehidupan Generasi Z dalam dunia yang semakin terkoneksi.
+          </p>
+
+          <button class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-bold">
+            Baca Edisi 1
+          </button>
+
+        </div>
+
+        <!-- EDISI 2 -->
+        <div class="glass rounded-3xl p-10 hover:-translate-y-2 transition-all duration-300 cursor-pointer"
+          id="btnEdisi2">
+
+          <span class="text-indigo-400 text-xs uppercase tracking-widest font-bold">
+            Edisi 02
+          </span>
+
+          <h3 class="text-3xl font-black mt-4 mb-4">
+            E-Wallet &
+            Transaksi Digital
+          </h3>
+
+          <p class="text-slate-400 mb-8">
+            Kemudahan finansial atau pemicu perilaku boros?
+          </p>
+
+          <button class="px-8 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-bold">
+            Baca Edisi 2
+          </button>
+
+        </div>
+
+      </div>
+
     </div>
   </header>
 
-  <main id="magazineContent" class="container mx-auto px-6 py-20 hidden">
-    <section id="editorial" class="mb-24 max-w-4xl mx-auto">
+  <main id="edisi1Content" class="container mx-auto px-6 py-20 hidden">
+    <section id="editorial1" class="mb-24 max-w-4xl mx-auto">
+      <div class="glass p-8 md:p-16 rounded-3xl">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xl mb-4 block">Editorial Edisi 1</span>
+        <div>
+          <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+            penulis: Muhammad Aiman Najib
+          </span>
+        </div>
+        <div>
+          <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+            Peer review: Muhammad Bisri Rukyati
+          </span>
+        </div>
+        </span>
+        <div class="prose prose-invert prose-lg">
+          <div
+            class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
+            <p>
+              Selamat datang di edisi perdana Gen Z Connect, sebuah ruang yang mengangkat dinamika Generasi Z di tengah
+              pesatnya perkembangan teknologi digital. Kehadiran media sosial, internet, dan perangkat pintar telah
+              menjadi bagian penting dalam kehidupan sehari-hari, terutama bagi generasi yang tumbuh bersama teknologi.
+              Hal ini menjadikan Generasi Z sebagai kelompok yang adaptif, kreatif, dan terhubung secara global.
+            </p>
+            <p>
+              Namun, di balik berbagai kemudahan tersebut, teknologi juga membawa tantangan yang tidak bisa diabaikan.
+              Penggunaan media sosial yang berlebihan dapat memengaruhi karakter, interaksi sosial, hingga kesehatan
+              mental. Tekanan sosial, ketergantungan digital, serta paparan informasi negatif menjadi beberapa dampak
+              yang perlu diperhatikan agar tidak mengganggu keseimbangan kehidupan sehari-hari
+            </p>
+            <p>
+              Tidak dapat dipungkiri bahwa e-wallet memberikan banyak manfaat. Proses transaksi menjadi lebih cepat,
+              efisien, dan aman karena pengguna tidak perlu membawa uang tunai dalam jumlah besar. Selain itu,
+              penggunaan
+              dompet digital juga membantu masyarakat beradaptasi dengan sistem pembayaran modern yang semakin
+              berkembang.
+              Dalam situasi tertentu, e-wallet bahkan dapat membantu mahasiswa mengatur pengeluaran melalui fitur
+              pencatatan transaksi yang tersedia pada aplikasi.
+            </p>
+            <p>
+              Melalui edisi ini, Gen Z Connect hadir untuk memberikan wawasan sekaligus mengajak pembaca agar lebih
+              bijak dalam memanfaatkan teknologi. Dengan memahami dampak positif dan negatifnya, diharapkan Generasi Z
+              mampu menggunakan media sosial secara cerdas, bertanggung jawab, dan tetap menjaga kesehatan mental di era
+              digital yang terus berkembang.
+            </p>
+            <p>
+              1.
+            </p>
+            <p>
+              2
+            </p>
+            <p>
+              3.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+            <button
+              class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+              Baca Selengkapnya
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="artikel-utama1" class="mb-24 max-w-6xl mx-auto">
+
+      <div class="text-center mb-12">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
+          Artikel Pilihan
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-black">
+          Baca Artikel Lengkap
+        </h2>
+
+        <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+          Menyajikan wawasan dan inspirasi tentang bagaimana Generasi Z beradaptasi, belajar, berinteraksi, dan
+          berkembang di tengah pesatnya transformasi digital.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <!-- CARD 1 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200"
+            class="w-full h-56 object-cover" alt="Distraksi Digital">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              ARTIKEL UTAMA 1
+
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Muhammad Bisri Rukyati
+                </span>
+              </div>
+
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Muhammad Aiman Najib
+                </span>
+              </div>
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              Dampak Media Sosial terhadap Karakter Generasi Z dalam Kehidupan Sehari-hari
+            </h3>
+
+            <div class="relative">
+
+              <!-- ARTICLE -->
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Generasi Z merupakan generasi yang tumbuh di tengah perkembangan teknologi digital yang sangat pesat.
+                  Mereka lahir saat internet, smartphone, dan media sosial sudah menjadi bagian dari kehidupan
+                  sehari-hari. Media sosial seperti Instagram, TikTok, YouTube, Facebook, dan Twitter tidak hanya
+                  digunakan untuk berkomunikasi, tetapi juga untuk mencari informasi, mengekspresikan diri, membangun
+                  relasi sosial, dan membentuk identitas pribadi. Bella Ayu Wandira menjelaskan bahwa Generasi Z adalah
+                  generasi yang lahir sekitar tahun 1995–2010 dan dikenal adaptif terhadap teknologi, realistis,
+                  terbuka, komunikatif, serta aktif dalam komunitas digital.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penggunaan media sosial pada generasi ini di Indonesia sangat tinggi. Berdasarkan riset We Are Social
+                  Hootsuite tahun 2023, jumlah pengguna media sosial di Indonesia mencapai 150 juta orang atau sekitar
+                  56% dari total populasi. Survei McKinsey juga menunjukkan bahwa 48% Generasi Z mengakses media sosial
+                  berkali-kali dalam sehari. Hal ini membuktikan bahwa media sosial telah menjadi bagian penting dalam
+                  kehidupan mereka dan hampir tidak dapat dipisahkan dari aktivitas harian.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Menurut Siahaan (2022), media sosial juga berperan dalam pembentukan karakter melalui penanaman
+                  kepercayaan diri dan nilai moral. Konten positif dari kreator dapat menjadi inspirasi bagi Generasi Z
+                  untuk mengembangkan karakter baik seperti jujur, kreatif, dan berani berpendapat. Namun jika tidak
+                  diawasi, rasa percaya diri yang berlebihan justru dapat berubah menjadi perilaku negatif seperti
+                  membuat konten yang melanggar norma sosial demi popularitas . Oleh karena itu, peran keluarga, guru,
+                  dan lingkungan sekitar sangat penting dalam mengarahkan penggunaan media sosial agar tetap sehat dan
+                  mendidik.</p>
+
+                <p class="text-slate-400 mb-6">
+                  Secara keseluruhan, media sosial memberikan pengaruh yang sangat kuat terhadap karakter mereka.
+                  Dampaknya bisa menjadi positif jika digunakan untuk belajar, berkarya, dan membangun relasi yang
+                  sehat, tetapi juga bisa menjadi negatif jika digunakan tanpa kontrol dan kesadaran diri. Oleh karena
+                  itu, penggunaan media sosial harus disertai edukasi, pendampingan, dan pengawasan yang tepat agar
+                  Generasi ini mampu memanfaatkan teknologi sebagai alat perkembangan diri, bukan sebagai sumber masalah
+                  dalam pembentukan karakter mereka. </p>
+
+                <div class="mt-10 border-t border-slate-700 pt-6">
+                  <h4 class="font-bold text-white mb-2">Referensi Utama</h4>
+                  <p class="text-slate-400 text-sm">
+                    Siahaan, R. (2022). Pengaruh Media Sosial terhadap Pembentukan Karakter Remaja di Era Digital.
+                    Jurnal Pendidikan dan Karakter, 8(1), 45–52.
+                  </p>
+                </div>
+
+              </div>
+
+              <!-- FADE -->
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+
+            </div>
+
+            <!-- BUTTON -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+              <button
+                class="btnReadMore px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
+
+              <a href="https://share.google/WH4a4GY6UaVFXIT8O" target="_blank"
+                class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+                Baca Artikel →
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1200" class="w-full h-56 object-cover"
+            alt="Mobile Banking">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              ARTIKEL UTAMA 2
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Muhammad Aiman Najib
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Azzaqi Aulia Putra
+                </span>
+              </div>
+            </span>
+
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              Kesehatan Mental di Era Serba Digital: Gen Z dalam Sorotan
+            </h3>
+
+            <div class="relative">
+
+              <!-- Artikel -->
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Perkembangan teknologi digital telah mengubah cara hidup masyarakat, terutama Generasi Z yang tumbuh
+                  bersama internet, telepon pintar, dan media sosial. Kehadiran teknologi memang memudahkan komunikasi,
+                  akses informasi, hingga pembelajaran. Namun, di balik kemudahan tersebut, muncul tantangan besar
+                  terhadap kesehatan mental, terutama pada remaja dan anak muda yang menjadi pengguna paling aktif.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penelitian dalam jurnal GUIDENA menjelaskan bahwa kondisi mental di era digital menjadi topik yang
+                  semakin penting untuk diteliti karena penggunaan media sosial dan teknologi membawa dampak positif
+                  sekaligus risiko yang serius. Penelitian ini menggunakan analisis bibliometrik dari pangkalan data
+                  Scopus pada rentang tahun 2013–2023 dengan kata kunci “kesehatan mental” dan “era digital”. Hasilnya
+                  ditemukan sebanyak 308 artikel dari 192 jurnal yang membahas topik tersebut. Data ini menunjukkan
+                  bahwa perhatian akademik terhadap kesehatan mental di era digital terus meningkat
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu faktor terbesar yang memengaruhi kesehatan mental adalah penggunaan media sosial yang
+                  berlebihan. Banyak remaja merasa harus selalu tampil sempurna karena melihat standar kecantikan, gaya
+                  hidup mewah, dan pencapaian orang lain di internet. Kondisi ini dapat menimbulkan rasa cemas, rendah
+                  diri, hingga depresi. Penelitian juga menunjukkan bahwa topik seperti kesehatan mental, manusia,
+                  perempuan, dan remaja menjadi fokus utama dalam berbagai penelitian, yang berarti perempuan dan remaja
+                  menjadi kelompok yang paling banyak dibahas.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Salah satu faktor terbesar yang memengaruhi kesehatan mental adalah penggunaan media sosial yang
+                  berlebihan. Banyak remaja merasa harus selalu tampil sempurna karena melihat standar kecantikan, gaya
+                  hidup mewah, dan pencapaian orang lain di internet. Kondisi ini dapat menimbulkan rasa cemas, rendah
+                  diri, hingga depresi. Penelitian juga menunjukkan bahwa topik seperti kesehatan mental, manusia,
+                  perempuan, dan remaja menjadi fokus utama dalam berbagai penelitian, yang berarti perempuan dan remaja
+                  menjadi kelompok yang paling banyak dibahas.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Selain media sosial, tekanan dari kehidupan modern juga menjadi faktor penting dalam meningkatnya
+                  masalah kesehatan mental. Tuntutan akademik, persaingan sosial, serta perubahan gaya hidup di era
+                  digital membuat banyak remaja mengalami stres yang lebih tinggi. Dalam berbagai penelitian, topik
+                  seperti kecemasan, depresi, tekanan sosial, dan kesehatan emosional menjadi pembahasan yang paling
+                  relevan. Hal ini menunjukkan bahwa kehidupan digital dan tekanan lingkungan sangat memengaruhi
+                  kesehatan psikologis masyarakat, terutama remaja yang sedang mengalami perubahan besar dalam
+                  pendidikan, hubungan sosial, dan aktivitas sehari-hari
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Kutipan ahli juga memperkuat hal ini. Fitzpatrick (2017) melalui penelitiannya tentang terapi berbasis
+                  chatbot bernama Woebot menunjukkan bahwa teknologi juga dapat digunakan sebagai solusi untuk membantu
+                  mengatasi gejala depresi dan kecemasan pada anak muda. Artinya, teknologi tidak selalu menjadi
+                  penyebab masalah, tetapi juga bisa menjadi alat bantu jika digunakan secara tepat.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Meski demikian, penggunaan teknologi tetap membutuhkan kontrol dan pendampingan. Keluarga, sekolah,
+                  dan lingkungan memiliki peran penting dalam membantu remaja menggunakan media sosial secara sehat.
+                  Edukasi digital harus diberikan agar Generasi Z tidak hanya cerdas secara teknologi, tetapi juga kuat
+                  secara mental.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+
+                  Secara keseluruhan, era digital membawa peluang besar sekaligus tantangan serius bagi kondisi mental.
+                  Jika digunakan secara bijak, teknologi dapat menjadi alat pembelajaran dan pengembangan diri. Namun,
+                  jika digunakan tanpa batas, dampaknya bisa mengganggu keseimbangan emosi dan kualitas hidup remaja.
+                  Karena itu, kesadaran dan pengawasan menjadi kunci utama dalam menjaga kesehatan psikologis di era
+                  digital.
+                </p>
+
+
+                <div class="mt-10 border-t border-slate-700 pt-6">
+                  <h4 class="font-bold text-white mb-2">
+                    Referensi Utama
+                  </h4>
+
+                  <p class="text-slate-400 text-sm">
+                    Kaur, Dr. S., Jain, T., & Kaur, P. (2023). Effect of COVID 19 on mental health: A bibliometric
+                    analysis using scopus database. International Journal of Multidisciplinary Trends, 5(5), 26–45
+                  </p>
+                </div>
+
+              </div>
+
+              <!-- Fade -->
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+
+            </div>
+
+            <!-- Tombol -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+              <button
+                class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
+
+              <a href="https://share.google/i85FLAJ9Pc6T7U62i" target="_blank" rel="noopener noreferrer"
+                class="w-full sm:w-auto text-center px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+                Baca Artikel →
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="opini1" class="mb-24 max-w-6xl mx-auto">
+
+      <div class="text-center mb-12">
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
+          Rubrik
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-black">
+          Analisis & Solusi
+        </h2>
+
+        <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+          Jelajahi analisis dan solusi seputar gaya hidup digital Gen Z, perkembangan teknologi, serta tantangan dan
+          peluang di era transformasi digital.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Card Opini 1  -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200"
+            class="w-full h-56 object-cover" alt="Opini E-Wallet">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              ANALISIS
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Azzaqi Aulia Putra
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Bariq Byandra Bayusya
+                </span>
+              </div>
+            </span>
+            <h3 class="text-2xl font-black mt-3 mb-6">
+              Analisis Fenomena Digital: Antara Peluang dan Tantangan bagi Generasi Z
+            </h3>
+            <div class="relative">
+              <div
+                class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
+
+                <p>
+                  Generasi Z merupakan kelompok yang lahir dan tumbuh di era digital, sehingga memiliki tingkat
+                  literasi teknologi yang tinggi. Dalam bidang komunikasi digital, Generasi ini dikenal memanfaatkan
+                  media sosial sebagai sarana utama untuk berinteraksi, memperoleh informasi, serta membentuk
+                  identitas diri. Kehadiran berbagai platform digital juga membuat akses informasi menjadi sangat
+                  cepat dan mudah, sehingga mereka mampu mengikuti perkembangan zaman secara lebih adaptif
+                  dibandingkan generasi sebelumnya.
+
+                </p>
+
+                <p>
+                  Namun, tingginya intensitas penggunaan teknologi turut menghadirkan berbagai tantangan. Beberapa di
+                  antaranya adalah penurunan kualitas interaksi sosial secara langsung, meningkatnya ketergantungan
+                  digital, serta tingginya risiko terpapar informasi yang tidak valid. Dalam kehidupan sehari-hari,
+                  tidak sedikit remaja yang lebih fokus pada layar gawai dibandingkan lingkungan sekitarnya, sehingga
+                  komunikasi tatap muka berkurang dan hubungan sosial menjadi kurang mendalam.
+                </p>
+
+                <p>
+                  Selain itu, berbagai studi dalam bidang psikologi menunjukkan bahwa penggunaan media digital secara
+                  berlebihan dapat berdampak pada kesehatan mental, seperti meningkatnya kecemasan, stres, dan
+                  menurunnya konsentrasi. Paparan konten yang terus-menerus, tekanan sosial di media digital, serta
+                  kebiasaan membandingkan diri dengan orang lain juga dapat memengaruhi kepercayaan diri individu.
+                  Jika tidak dikelola dengan baik, kondisi ini berpotensi menurunkan kualitas hidup secara
+                  keseluruhan.
+                </p>
+
+                <p>
+                  Oleh karena itu, diperlukan keseimbangan antara pemanfaatan teknologi dan pengelolaan penggunaannya
+                  agar dampak negatif dapat diminimalkan, sementara manfaatnya tetap dirasakan secara optimal.
+                </p>
+
+              </div>
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+            </div>
+
+            <!-- FOOTER -->
+            <div class="mt-10 border-t border-slate-700 pt-6">
+              <p class="text-slate-500 text-sm">
+                Analisis mengenai dampak perkembangan teknologi digital terhadap kehidupan Generasi Z.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+              <button
+                class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+                Baca Selengkapnya
+              </button>
+
+            </div>
+
+          </div>
+        </div>
+        <!-- Card Opini 2 -->
+        <div class="glass rounded-3xl overflow-hidden hover:-translate-y-2 transition-all duration-300">
+
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1200" class="w-full h-56 object-cover"
+            alt="Opini Digital Lifestyle">
+
+          <div class="p-8">
+
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
+              SOLUSI
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Bariq Byandra Bayusya
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Tubagus Sahrul Romadon
+                </span>
+              </div>
+            </span>
+            <h3 class="text-2xl font-black mt-3 mb-4">
+              Solusi Tantangan Digital: Menciptakan Keseimbangan bagi Generasi Z
+            </h3>
+
+            <div class="relative">
+
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
+
+                <p class="text-slate-400 mb-6">
+                  Untuk mengatasi berbagai permasalahan tersebut, diperlukan pendekatan berbasis literasi digital yang
+                  komprehensif. Literasi digital tidak hanya mencakup kemampuan menggunakan teknologi, tetapi juga
+                  kemampuan berpikir kritis dalam menyaring informasi, memahami sumber, serta tidak mudah terpengaruh
+                  oleh berita yang belum terverifikasi.
+
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Selain itu, edukasi mengenai digital well-being menjadi hal yang penting untuk membantu Generasi Z
+                  mengelola penggunaan teknologi secara bijak. Upaya yang dapat dilakukan antara lain dengan mengatur
+                  durasi penggunaan gawai, mengambil jeda dari media sosial, serta memprioritaskan kesehatan mental dan
+                  aktivitas yang lebih produktif. logo ini tanpa teks
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Penguatan interaksi sosial secara langsung juga perlu terus dikembangkan guna menjaga keseimbangan
+                  antara dunia digital dan kehidupan nyata. Kegiatan seperti berkumpul bersama teman, berdiskusi, maupun
+                  berpartisipasi dalam aktivitas di luar ruangan dapat meningkatkan kualitas hubungan sosial.
+                </p>
+
+                <p class="text-slate-400 mb-6">
+                  Di sisi lain, kolaborasi antara lingkungan pendidikan, keluarga, dan masyarakat memiliki peran penting
+                  dalam membentuk pola penggunaan teknologi yang sehat, produktif, dan bertanggung jawab. Dengan
+                  kesadaran dan pengelolaan yang tepat, teknologi tidak hanya menjadi sumber permasalahan, tetapi juga
+                  dapat dimanfaatkan sebagai sarana untuk mendukung perkembangan diri dan meningkatkan kualitas hidup
+                  generasi muda
+                </p>
+              </div>
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              </div>
+            </div>
+            <div class="mt-10 border-t border-slate-700 pt-6">
+              <p class="text-slate-500 text-sm">
+                Solusi untuk menciptakan keseimbangan antara pemanfaatan teknologi digital dan kehidupan sosial Generasi
+                Z.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
+
+            <button
+              class="btnReadMore w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
+              Baca Selengkapnya
+            </button>
+          </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="feature1" class="mb-24 max-w-4xl mx-auto">
+
+      <div class="glass p-8 md:p-12 rounded-3xl border-l-4 border-indigo-500">
+
+        <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">
+          Feature
+          <div>
+            <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+              penulis: Muhammad Bisri Rukyati
+            </span>
+          </div>
+          <div>
+            <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+              Peer review: Azzaqi Aulia Putra
+            </span>
+          </div>
+        </span>
+        <h2 class="text-2xl md:text-3xl font-black mb-6">
+          Sehari Lepas dari Internet, Apa yang Terjadi?
+        </h2>
+
+        <!-- CONTENT WRAPPER -->
+        <div class="relative">
+
+          <!-- TEXT -->
+          <div id="featureContent"
+            class="text-slate-400 space-y-5 leading-relaxed max-h-[320px] overflow-hidden transition-all duration-500">
+
+            <p>Pagi itu terasa berbeda bagi Bisri. Tidak ada suara notifikasi yang biasanya membangunkannya, tidak ada
+              layar ponsel yang langsung menyita perhatiannya begitu membuka mata. Untuk pertama kalinya, ia memutuskan
+              menjalani satu hari penuh tanpa internet. Keputusan sederhana, tetapi cukup menantang bagi seseorang yang
+              terbiasa terhubung dengan dunia digital setiap saat.</p>
+
+            <p>Beberapa menit setelah bangun, tangannya secara refleks meraba ponsel di samping tempat tidur. Layar
+              sempat terbuka, sebelum akhirnya ia tersadar bahwa tidak ada koneksi yang bisa digunakan.
+              Rasa penasaran pun muncul—apakah ada pesan baru, kabar penting, atau sekadar unggahan terbaru dari
+              teman-temannya? Namun kali ini, Bisri memilih menahan diri. Ponsel itu kembali diletakkan, meski masih
+              disertai sedikit keraguan.</p>
+
+            <p>Memasuki pagi, suasana terasa janggal. Tanpa internet, waktu seolah berjalan lebih lambat. Aktivitas yang
+              biasanya diisi dengan menelusuri berbagai konten kini berganti dengan keheningan. Rasa bosan perlahan
+              muncul, diiringi kesadaran bahwa selama ini ia terlalu bergantung pada dunia digital sebagai sumber
+              hiburan utama..</p>
+
+            <p>Namun, kondisi tersebut justru mendorongnya melakukan hal-hal yang selama ini jarang diperhatikan.
+              Pekerjaan rumah diselesaikan tanpa gangguan notifikasi yang biasanya datang silih berganti. Obrolan dengan
+              keluarga pun berlangsung lebih lama dari biasanya. Percakapan yang awalnya terasa canggung perlahan
+              berubah menjadi hangat, bahkan menyenangkan. Tanpa disadari, kebersamaan sederhana itu mulai terasa
+              berarti.</p>
+
+            <p>Siang hari menjadi titik perubahan. Sebuah buku yang lama terabaikan di rak akhirnya diambil. Pada
+              awalnya, fokus terasa sulit karena pikiran masih terbiasa dengan rangsangan cepat dari dunia digital.
+              Namun, seiring waktu, ia mulai larut dalam isi bacaan. Tanpa gangguan apa pun, muncul ketenangan yang
+              sebelumnya jarang dirasakan.</p>
+
+            <p>Menjelang sore, Bisri duduk di teras rumah sambil memperhatikan lingkungan sekitar. Banyak hal kecil yang
+              sebelumnya luput dari perhatian kini terasa lebih jelas—hembusan angin, aktivitas orang-orang, hingga
+              suasana yang ternyata cukup menenangkan. Momen tersebut memberinya ruang untuk berpikir dan benar-benar
+              hadir di dunia nyata.</p>
+
+            <p>Ketika malam tiba, ada perubahan yang terasa dalam dirinya. Pikiran menjadi lebih ringan, tanpa tekanan
+              dari arus informasi yang biasanya tidak pernah berhenti. Keinginan untuk membandingkan diri dengan orang
+              lain di media sosial pun perlahan menghilang. Sehari tanpa internet justru menghadirkan pengalaman yang
+              tidak terduga ketenangan yang sederhana, tetapi bermakna.</p>
+
+            <p>Pengalaman itu menyadarkan bahwa internet memang bagian penting dari kehidupan modern. Namun, di balik
+              kemudahan yang ditawarkan, ada risiko ketergantungan yang sering kali tidak disadari. Dari satu hari tanpa
+              koneksi, Bisri belajar bahwa keseimbangan antara dunia digital dan kehidupan nyata perlu dijaga. Sesekali
+              menjauh bukan berarti tertinggal, melainkan memberi kesempatan untuk kembali memahami apa yang benar-benar
+              penting.</p>
+          </div>
+
+          <!-- FADE -->
+          <div id="featureFade" class="h-32 -mt-32 bg-gradient-to-t from-slate-950 to-transparent pointer-events-none">
+          </div>
+
+        </div>
+
+        <!-- BUTTON -->
+        <div class="mt-6 text-center">
+
+          <button id="featureBtn" onclick="toggleFeature()"
+            class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 rounded-full font-semibold transition">
+            Baca Selengkapnya
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="profil1" class="mb-20">
+      <h3 class="text-center text-sm font-bold uppercase tracking-widest text-slate-500 mb-12">
+        Kru Redaksi
+      </h3>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image1.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
+          <p class="font-bold text-sm">Muhammad Aiman Najib</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Pemimpin Redaksi
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image2.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
+          <p class="font-bold text-sm">Muhammad Bisri Rukyati</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Design & Layout
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image3.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
+          <p class="font-bold text-sm">Tubagus Sahrul Romadon</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Editor & Penulis
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image4.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
+          <p class="font-bold text-sm">Bariq Byandra Bayusya</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Anggota
+          </p>
+        </div>
+        <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image5.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
+          <p class="font-bold text-sm">Azzaki Aulia Putra</p>
+          <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
+            Anggota
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <main id="edisi2Content" class="container mx-auto px-6 py-20 hidden">
+    <section id="editorial2" class="mb-24 max-w-4xl mx-auto">
       <div class="glass p-8 md:p-16 rounded-3xl">
         <span class="text-indigo-500 font-bold uppercase tracking-widest text-xl mb-4 block">Editorial</span>
+        <div>
+          <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+            penulis: Tubagus Sahrul Romadon
+          </span>
+        </div>
+        <div>
+          <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+            Peer review: Muhammad Bisri Rukyati
+          </span>
+        </div>
+        </span>
         <div class="prose prose-invert prose-lg">
           <div
             class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
@@ -215,7 +940,7 @@
       </div>
     </section>
 
-    <section id="artikel-utama" class="mb-24 max-w-6xl mx-auto">
+    <section id="artikel-utama2" class="mb-24 max-w-6xl mx-auto">
 
       <div class="text-center mb-12">
         <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
@@ -244,6 +969,16 @@
 
             <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
               ARTIKEL UTAMA 1
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Muhammad Bisri Rukyati
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: muhammad aiman najib
+                </span>
+              </div>
             </span>
 
             <h3 class="text-2xl font-black mt-3 mb-4">
@@ -252,7 +987,7 @@
             <div class="relative">
 
               <!-- Artikel -->
-              <div id="artikelWrapper" class="overflow-hidden max-h-[350px] transition-all duration-500">
+              <div class="artikelWrapper overflow-hidden max-h-[350px] transition-all duration-500">
 
                 <p class="text-slate-400 mb-6">
                   Perkembangan teknologi digital telah membawa perubahan besar dalam berbagai aspek kehidupan
@@ -353,8 +1088,8 @@
               </div>
 
               <!-- Efek Fade -->
-              <div id="fadeOverlay"
-                class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
+              <div
+                class="fadeOverlay absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-slate-950 to-transparent">
               </div>
 
             </div>
@@ -362,7 +1097,7 @@
             <!-- Tombol -->
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-6">
 
-              <button id="btnReadMore"
+              <button class="btnReadMore"
                 class="w-full sm:w-auto px-6 py-3 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-full font-semibold transition">
                 Baca Selengkapnya
               </button>
@@ -388,6 +1123,16 @@
 
             <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
               ARTIKEL UTAMA 2
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Muhammad Aiman Najib
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Azzaqi Aulia Putra
+                </span>
+              </div>
             </span>
 
             <h3 class="text-2xl font-black mt-3 mb-4">
@@ -510,11 +1255,11 @@
 
     </section>
 
-    <section id="opini" class="mb-24 max-w-6xl mx-auto">
+    <section id="opini2" class="mb-24 max-w-6xl mx-auto">
 
       <div class="text-center mb-12">
         <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs block mb-3">
-          Opini Pilihan
+          Rubrik
         </span>
 
         <h2 class="text-4xl md:text-5xl font-black">
@@ -537,8 +1282,17 @@
 
             <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
               OPINI 1
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Azzaqi Aulia Putra
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Bariq Byandra Bayusya
+                </span>
+              </div>
             </span>
-
             <h3 class="text-2xl font-black mt-3 mb-6">
               E-Wallet: Solusi Finansial atau Jebakan Konsumtif?
             </h3>
@@ -547,16 +1301,20 @@
                 class="artikelWrapper max-h-[180px] overflow-hidden transition-all duration-500 text-slate-400 space-y-5 leading-relaxed">
 
                 <p>
-                  Perkembangan teknologi digital telah mengubah cara masyarakat melakukan transaksi keuangan. Salah satu
-                  inovasi yang paling banyak digunakan saat ini adalah e-wallet atau dompet digital. Kehadiran e-wallet
+                  Perkembangan teknologi digital telah mengubah cara masyarakat melakukan transaksi keuangan. Salah
+                  satu
+                  inovasi yang paling banyak digunakan saat ini adalah e-wallet atau dompet digital. Kehadiran
+                  e-wallet
                   seperti DANA, GoPay, OVO, dan ShopeePay menawarkan berbagai kemudahan yang membuat aktivitas
                   pembayaran
-                  menjadi lebih cepat, praktis, dan efisien. Bagi mahasiswa yang hidup di tengah perkembangan teknologi,
+                  menjadi lebih cepat, praktis, dan efisien. Bagi mahasiswa yang hidup di tengah perkembangan
+                  teknologi,
                   penggunaan e-wallet bahkan telah menjadi bagian dari gaya hidup sehari-hari.
                 </p>
 
                 <p>
-                  Sebagai mahasiswa, saya melihat penggunaan e-wallet memiliki banyak manfaat. Proses pembayaran menjadi
+                  Sebagai mahasiswa, saya melihat penggunaan e-wallet memiliki banyak manfaat. Proses pembayaran
+                  menjadi
                   lebih mudah karena tidak perlu membawa uang tunai dalam jumlah besar. Hanya dengan menggunakan
                   smartphone, mahasiswa dapat membeli makanan, membayar transportasi online, berbelanja kebutuhan
                   kuliah,
@@ -565,7 +1323,8 @@
                 </p>
 
                 <p>
-                  Selain kemudahan transaksi, e-wallet juga menawarkan berbagai program promosi yang menarik. Cashback,
+                  Selain kemudahan transaksi, e-wallet juga menawarkan berbagai program promosi yang menarik.
+                  Cashback,
                   diskon, voucher belanja, dan potongan harga menjadi daya tarik utama yang membuat banyak mahasiswa
                   memilih pembayaran digital dibandingkan pembayaran tunai. Tidak sedikit mahasiswa yang merasa dapat
                   menghemat pengeluaran karena sering mendapatkan promo dari aplikasi e-wallet yang digunakan.
@@ -573,8 +1332,10 @@
 
                 <p>
                   Namun, di balik berbagai keuntungan tersebut, penggunaan e-wallet juga memiliki sisi lain yang perlu
-                  diperhatikan. Kemudahan transaksi yang ditawarkan sering kali membuat pengguna tidak menyadari jumlah
-                  uang yang telah dikeluarkan. Jika menggunakan uang tunai, seseorang dapat melihat secara langsung uang
+                  diperhatikan. Kemudahan transaksi yang ditawarkan sering kali membuat pengguna tidak menyadari
+                  jumlah
+                  uang yang telah dikeluarkan. Jika menggunakan uang tunai, seseorang dapat melihat secara langsung
+                  uang
                   yang berkurang dari dompetnya. Sebaliknya, ketika menggunakan e-wallet, transaksi hanya dilakukan
                   dengan
                   beberapa sentuhan pada layar smartphone sehingga pengeluaran terasa lebih ringan meskipun jumlahnya
@@ -609,7 +1370,8 @@
                 </p>
 
                 <p>
-                  Oleh karena itu, penting bagi mahasiswa untuk meningkatkan literasi keuangan. Pengguna perlu memahami
+                  Oleh karena itu, penting bagi mahasiswa untuk meningkatkan literasi keuangan. Pengguna perlu
+                  memahami
                   perbedaan antara kebutuhan dan keinginan sebelum melakukan transaksi. Selain itu, fitur pencatatan
                   transaksi yang tersedia pada aplikasi e-wallet sebaiknya dimanfaatkan untuk memantau pengeluaran
                   secara
@@ -620,7 +1382,8 @@
                 <p>
                   Pada akhirnya, e-wallet dapat menjadi solusi finansial yang sangat membantu jika digunakan secara
                   bijak.
-                  Kemudahan, kecepatan, dan keamanan yang ditawarkan mampu mendukung aktivitas mahasiswa dalam kehidupan
+                  Kemudahan, kecepatan, dan keamanan yang ditawarkan mampu mendukung aktivitas mahasiswa dalam
+                  kehidupan
                   sehari-hari. Namun, tanpa pengelolaan keuangan yang baik, e-wallet juga dapat menjadi jebakan
                   konsumtif
                   yang membuat pengeluaran semakin tidak terkendali. Oleh karena itu, keseimbangan antara pemanfaatan
@@ -662,8 +1425,17 @@
 
             <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">
               OPINI 2
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  penulis: Bariq Byandra Bayusya
+                </span>
+              </div>
+              <div>
+                <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+                  Peer review: Tubagus Sahrul Romadon
+                </span>
+              </div>
             </span>
-
             <h3 class="text-2xl font-black mt-3 mb-4">
               E-Wallet sebagai Pendorong Gaya Hidup Digital Mahasiswa
             </h3>
@@ -676,7 +1448,8 @@
                   Perkembangan teknologi digital telah menciptakan berbagai inovasi yang memudahkan kehidupan
                   masyarakat, salah satunya adalah e-wallet atau dompet digital. Kehadiran layanan seperti ShopeePay,
                   DANA, GoPay, dan OVO telah mengubah cara masyarakat melakukan transaksi sehari-hari. Di kalangan
-                  mahasiswa, penggunaan e-wallet bahkan sudah menjadi bagian dari aktivitas rutin yang sulit dipisahkan
+                  mahasiswa, penggunaan e-wallet bahkan sudah menjadi bagian dari aktivitas rutin yang sulit
+                  dipisahkan
                   dari kehidupan kampus dan gaya hidup modern.
                 </p>
 
@@ -688,9 +1461,11 @@
                 </p>
 
                 <p class="text-slate-400 mb-6">
-                  Salah satu manfaat terbesar e-wallet adalah kemudahan dalam melakukan transaksi. Mahasiswa tidak perlu
+                  Salah satu manfaat terbesar e-wallet adalah kemudahan dalam melakukan transaksi. Mahasiswa tidak
+                  perlu
                   lagi membawa uang tunai dalam jumlah banyak ketika pergi ke kampus atau beraktivitas di luar rumah.
-                  Seluruh pembayaran dapat dilakukan melalui smartphone hanya dalam hitungan detik. Kemudahan ini tentu
+                  Seluruh pembayaran dapat dilakukan melalui smartphone hanya dalam hitungan detik. Kemudahan ini
+                  tentu
                   memberikan kenyamanan yang sangat dibutuhkan oleh mahasiswa yang memiliki mobilitas tinggi dan
                   aktivitas yang padat.
                 </p>
@@ -704,7 +1479,8 @@
                 </p>
 
                 <p class="text-slate-400 mb-6">
-                  Penggunaan e-wallet juga berperan dalam mendorong terbentuknya budaya cashless society atau masyarakat
+                  Penggunaan e-wallet juga berperan dalam mendorong terbentuknya budaya cashless society atau
+                  masyarakat
                   tanpa uang tunai. Menurut saya, budaya ini memiliki banyak keuntungan karena mampu meningkatkan
                   efisiensi transaksi dan mengurangi risiko kehilangan uang fisik. Selain itu, transaksi digital juga
                   lebih mudah dilacak sehingga pengguna dapat mengetahui riwayat pengeluaran mereka secara lebih
@@ -712,8 +1488,10 @@
                 </p>
 
                 <p class="text-slate-400 mb-6">
-                  Keunggulan lain yang ditawarkan e-wallet adalah fitur pencatatan transaksi otomatis. Setiap pembelian
-                  yang dilakukan akan tercatat dalam aplikasi sehingga pengguna dapat memantau pengeluaran mereka dengan
+                  Keunggulan lain yang ditawarkan e-wallet adalah fitur pencatatan transaksi otomatis. Setiap
+                  pembelian
+                  yang dilakukan akan tercatat dalam aplikasi sehingga pengguna dapat memantau pengeluaran mereka
+                  dengan
                   lebih mudah. Fitur ini sebenarnya sangat bermanfaat bagi mahasiswa yang sedang belajar mengelola
                   keuangan pribadi. Dengan melihat riwayat transaksi, mahasiswa dapat mengevaluasi kebiasaan konsumsi
                   mereka dan membuat perencanaan keuangan yang lebih baik.
@@ -722,7 +1500,8 @@
                 <p class="text-slate-400 mb-6">
                   Meskipun sering mendapat kritik karena dianggap mendorong perilaku konsumtif, saya berpendapat bahwa
                   masalah tersebut tidak sepenuhnya disebabkan oleh e-wallet. Perilaku konsumtif dapat terjadi pada
-                  siapa saja, baik menggunakan uang tunai maupun pembayaran digital. Faktor yang lebih menentukan adalah
+                  siapa saja, baik menggunakan uang tunai maupun pembayaran digital. Faktor yang lebih menentukan
+                  adalah
                   kemampuan individu dalam mengontrol keuangan dan membedakan antara kebutuhan serta keinginan.
                 </p>
 
@@ -774,14 +1553,23 @@
       </div>
     </section>
 
-    <section id="feature" class="mb-24 max-w-4xl mx-auto">
+    <section id="feature2" class="mb-24 max-w-4xl mx-auto">
 
       <div class="glass p-8 md:p-12 rounded-3xl border-l-4 border-indigo-500">
 
         <span class="text-indigo-500 font-bold uppercase tracking-widest text-xs mb-4 block">
           Feature Article
+          <div>
+            <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+              penulis: Muhammad Bisri Rukyati
+            </span>
+          </div>
+          <div>
+            <span class="text-[9px] uppercase tracking-widest text-indigo-200 font-bold">
+              Peer review: Azzaqi Aulia Putra
+            </span>
+          </div>
         </span>
-
         <h2 class="text-2xl md:text-3xl font-black mb-6">
           E-Wallet dalam Kehidupan Mahasiswa: Praktis, Cepat, dan Sulit Dilepaskan
         </h2>
@@ -861,19 +1649,16 @@
 
     </section>
 
-    <section id="profil" class="mb-20">
+    <section id="profil2" class="mb-20">
       <h3 class="text-center text-sm font-bold uppercase tracking-widest text-slate-500 mb-12">
         Kru Redaksi
       </h3>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
         <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-         <div
-  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
-  <img
-    src="image1.jpeg"
-    alt="Profile"
-    class="w-full h-full object-cover rounded-full">
-</div>
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image1.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
           <p class="font-bold text-sm">Muhammad Aiman Najib</p>
           <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
             Pemimpin Redaksi
@@ -881,25 +1666,19 @@
         </div>
         <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
           <div
-  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
-  <img
-    src="image2.jpeg"
-    alt="Profile"
-    class="w-full h-full object-cover rounded-full">
-</div>
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image2.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
           <p class="font-bold text-sm">Muhammad Bisri Rukyati</p>
           <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
             Design & Layout
           </p>
         </div>
         <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
-         <div
-  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
-  <img
-    src="image3.jpeg"
-    alt="Profile"
-    class="w-full h-full object-cover rounded-full">
-</div>
+          <div
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image3.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
           <p class="font-bold text-sm">Tubagus Sahrul Romadon</p>
           <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
             Editor & Penulis
@@ -907,12 +1686,9 @@
         </div>
         <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
           <div
-  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
-  <img
-    src="image4.jpeg"
-    alt="Profile"
-    class="w-full h-full object-cover rounded-full">
-</div>
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image4.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
           <p class="font-bold text-sm">Bariq Byandra Bayusya</p>
           <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
             Anggota
@@ -920,12 +1696,9 @@
         </div>
         <div class="glass p-6 rounded-2xl text-center hover:bg-indigo-900/20 transition-colors">
           <div
-  class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
-  <img
-    src="image5.jpeg"
-    alt="Profile"
-    class="w-full h-full object-cover rounded-full">
-</div>
+            class="w-16 h-16 bg-indigo-900 rounded-full mx-auto mb-4 flex items-center justify-center overflow-hidden">
+            <img src="image5.jpeg" alt="Profile" class="w-full h-full object-cover rounded-full">
+          </div>
           <p class="font-bold text-sm">Azzaki Aulia Putra</p>
           <p class="text-[10px] text-indigo-400 uppercase tracking-widest mt-1">
             Anggota
@@ -939,176 +1712,80 @@
     <p>© 2026 Nexus Magazine Project. Akademik Digital.</p>
   </footer>
 
-  <!-- Editorial -->
   <script>
-    document.querySelectorAll(".btnReadMore").forEach((btn) => {
-      btn.addEventListener("click", function () {
+    /* =========================
+       ELEMENT UTAMA
+    ========================= */
+    const coverPage = document.getElementById("coverPage");
+    const navbar = document.getElementById("navbar");
+    const edisi1Content = document.getElementById("edisi1Content");
+    const edisi2Content = document.getElementById("edisi2Content");
 
-        const card = this.closest(".glass");
-        const content = card.querySelector(".artikelWrapper");
-        const fade = card.querySelector(".fadeOverlay");
+    const btnEdisi1 = document.getElementById("btnEdisi1");
+    const btnEdisi2 = document.getElementById("btnEdisi2");
 
-        const isCollapsed = content.classList.contains("max-h-[180px]")
-          || content.classList.contains("max-h-[350px]");
+    /* =========================
+       NAVIGASI EDISI
+    ========================= */
+    function showEdisi(edisi) {
+      coverPage.classList.add("hidden");
+      navbar.classList.remove("hidden");
 
-        if (isCollapsed) {
-          content.classList.remove("max-h-[180px]", "max-h-[350px]");
-          content.classList.add("max-h-[2000px]");
-          if (fade) fade.style.display = "none";
-          this.innerText = "Tutup";
-        } else {
-          content.classList.add("max-h-[180px]");
-          content.classList.remove("max-h-[2000px]");
-          if (fade) fade.style.display = "block";
-          this.innerText = "Baca Selengkapnya";
-        }
-
-      });
-    });
-  </script>
-  <!-- End Editorial -->
-
-  <!-- Artikel 1 -->
-  <script>
-    const btnReadMore = document.getElementById("btnReadMore");
-    const artikelWrapper = document.getElementById("artikelWrapper");
-    const fadeOverlay = document.getElementById("fadeOverlay");
-
-    let expanded = false;
-
-    btnReadMore.addEventListener("click", () => {
-
-      expanded = !expanded;
-
-      if (expanded) {
-
-        artikelWrapper.classList.remove("max-h-[350px]");
-        fadeOverlay.classList.add("hidden");
-
-        btnReadMore.textContent =
-          "Tampilkan Lebih Sedikit";
-
+      if (edisi === 1) {
+        edisi1Content.classList.remove("hidden");
+        edisi2Content.classList.add("hidden");
       } else {
-
-        artikelWrapper.classList.add("max-h-[350px]");
-        fadeOverlay.classList.remove("hidden");
-
-        btnReadMore.textContent =
-          "Baca Selengkapnya";
-
-        artikelWrapper.scrollIntoView({
-          behavior: "smooth",
-          block: "start"
-        });
+        edisi2Content.classList.remove("hidden");
+        edisi1Content.classList.add("hidden");
       }
-    });
-  </script>
-  <!-- End artikel 1 -->
 
-  <!-- Artikel 2 -->
-  <script>
-    document.querySelectorAll(".btnReadMore").forEach(button => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
 
-      button.addEventListener("click", () => {
+    if (btnEdisi1) btnEdisi1.addEventListener("click", () => showEdisi(1));
+    if (btnEdisi2) btnEdisi2.addEventListener("click", () => showEdisi(2));
 
-        const card = button.closest(".p-8");
-
-        const wrapper = card.querySelector(".artikelWrapper");
-        const overlay = card.querySelector(".fadeOverlay");
-
-        const expanded = !wrapper.classList.contains("max-h-[350px]");
-
-        if (expanded) {
-
-          wrapper.classList.add("max-h-[350px]");
-          overlay.classList.remove("hidden");
-          button.textContent = "Baca Selengkapnya";
-
-        } else {
-
-          wrapper.classList.remove("max-h-[350px]");
-          overlay.classList.add("hidden");
-          button.textContent = "Tampilkan Lebih Sedikit";
-
-        }
-      });
-    });
-  </script>
-  <!-- End Artikel 2 -->
-
-  <!-- opini 1 -->
-  <script>
+    /* =========================
+       READ MORE (SEMUA KARTU)
+       - FIX: tidak tabrakan event
+    ========================= */
     document.querySelectorAll(".btnReadMore").forEach((btn) => {
       btn.addEventListener("click", () => {
 
         const card = btn.closest(".glass");
-        const wrapper = card.querySelector(".artikelWrapper");
-        const overlay = card.querySelector(".fadeOverlay");
+        const content = card.querySelector(".artikelWrapper");
+        const fade = card.querySelector(".fadeOverlay");
 
-        const isCollapsed = wrapper.classList.contains("max-h-[160px]");
+        if (!content) return;
+
+        const isCollapsed = content.classList.contains("max-h-[350px]");
 
         if (isCollapsed) {
-          // OPEN (EXPAND)
-          wrapper.classList.remove("max-h-[160px]");
-          wrapper.classList.add("max-h-[2000px]");
+          content.classList.remove("max-h-[350px]");
+          content.classList.add("max-h-[2000px]");
 
-          if (overlay) overlay.style.display = "none";
-
-          btn.innerText = "Tampilkan Lebih Sedikit";
+          if (fade) fade.style.display = "none";
+          btn.innerText = "Tutup";
         } else {
-          // CLOSE (COLLAPSE)
-          wrapper.classList.remove("max-h-[2000px]");
-          wrapper.classList.add("max-h-[160px]");
+          content.classList.add("max-h-[350px]");
+          content.classList.remove("max-h-[2000px]");
 
-          if (overlay) overlay.style.display = "block";
-
+          if (fade) fade.style.display = "block";
           btn.innerText = "Baca Selengkapnya";
         }
 
       });
     });
-  </script>
-  <!-- end opini 1 -->
 
-  <!-- Homepage Baca disini -->
-  <script>
-    const btnBaca = document.getElementById("btnBaca");
-    const coverPage = document.getElementById("coverPage");
-    const magazineContent = document.getElementById("magazineContent");
-    const navbar = document.getElementById("navbar");
-    const menuHome = document.getElementById("menuHome");
-
-    btnBaca.addEventListener("click", () => {
-      coverPage.classList.add("hidden");
-      navbar.classList.remove("hidden");
-      magazineContent.classList.remove("hidden");
-      document.getElementById("editorial").scrollIntoView({
-        behavior: "smooth"
-      });
-
-    });
-
-    menuHome.addEventListener("click", (e) => {
-      e.preventDefault();
-      magazineContent.classList.add("hidden");
-      navbar.classList.add("hidden");
-      coverPage.classList.remove("hidden");
-
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
-
-    });
-  </script>
-  <!-- End Homepage Baca disini -->
-
-  <!-- Feature  -->
-  <script>
+    /* =========================
+       FEATURE TOGGLE
+    ========================= */
     function toggleFeature() {
       const content = document.getElementById("featureContent");
       const fade = document.getElementById("featureFade");
       const btn = document.getElementById("featureBtn");
+
+      if (!content || !fade || !btn) return;
 
       const isCollapsed = content.classList.contains("max-h-[320px]");
 
@@ -1124,41 +1801,127 @@
         btn.innerText = "Baca Selengkapnya";
       }
     }
-  </script>
-  <!-- End Feature -->
 
-  <!-- Responsive Mobile -->
-  <script>
+    /* =========================
+       NAVBAR HOME RESET
+    ========================= */
+    const menuHome = document.getElementById("menuHome");
+
+    if (menuHome) {
+      menuHome.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        history.replaceState(null, "", window.location.pathname);
+
+        coverPage.classList.remove("hidden");
+        navbar.classList.add("hidden");
+
+        edisi1Content.classList.add("hidden");
+        edisi2Content.classList.add("hidden");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    let edisi = 1;
+
+    function setEdisi(mode) {
+      edisi = mode;
+
+      if (edisi === 1) {
+        document.getElementById("linkEditorial").href = "#editorial1";
+        document.getElementById("linkArtikel").href = "#artikel-utama1";
+        document.getElementById("linkFeature").href = "#opini1";
+        document.getElementById("linkTim").href = "#profil1";
+
+        document.getElementById("edisi1Content").classList.remove("hidden");
+        document.getElementById("edisi2Content").classList.add("hidden");
+      }
+
+      if (edisi === 2) {
+        document.getElementById("linkEditorial").href = "#editorial2";
+        document.getElementById("linkArtikel").href = "#artikel-utama2";
+        document.getElementById("linkFeature").href = "#opini2";
+        document.getElementById("linkTim").href = "#profil2";
+
+        document.getElementById("edisi2Content").classList.remove("hidden");
+        document.getElementById("edisi1Content").classList.add("hidden");
+      }
+    }
+
+    // tombol klik cover
+    document.getElementById("btnEdisi1").onclick = () => setEdisi(1);
+    document.getElementById("btnEdisi2").onclick = () => setEdisi(2);
+
+    /* =========================
+       MOBILE MENU
+    ========================= */
     const hamburgerBtn = document.getElementById("hamburgerBtn");
     const mobileMenu = document.getElementById("mobileMenu");
     const menuHomeMobile = document.getElementById("menuHomeMobile");
 
-    hamburgerBtn.addEventListener("click", () => {
-      mobileMenu.classList.toggle("hidden");
-    });
+    if (hamburgerBtn && mobileMenu) {
+      hamburgerBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    }
 
-    document.querySelectorAll(".mobile-link").forEach(link => {
+    document.querySelectorAll(".mobile-link").forEach((link) => {
       link.addEventListener("click", () => {
         mobileMenu.classList.add("hidden");
       });
     });
 
-    menuHomeMobile.addEventListener("click", (e) => {
-      e.preventDefault();
+    if (menuHomeMobile) {
+      menuHomeMobile.addEventListener("click", (e) => {
+        e.preventDefault();
 
-      mobileMenu.classList.add("hidden");
+        mobileMenu.classList.add("hidden");
 
-      magazineContent.classList.add("hidden");
-      navbar.classList.add("hidden");
-      coverPage.classList.remove("hidden");
+        coverPage.classList.remove("hidden");
+        navbar.classList.add("hidden");
 
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
+        edisi1Content.classList.add("hidden");
+        edisi2Content.classList.add("hidden");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
       });
-    });
+    }
+
+    function setEdisi(mode) {
+
+      if (mode === 1) {
+
+        // DESKTOP
+        document.getElementById("linkEditorial").href = "#editorial1";
+        document.getElementById("linkArtikel").href = "#artikel-utama1";
+        document.getElementById("linkFeature").href = "#opini1";
+        document.getElementById("linkTim").href = "#profil1";
+
+        // MOBILE
+        document.getElementById("linkEditorialMobile").href = "#editorial1";
+        document.getElementById("linkArtikelMobile").href = "#artikel-utama1";
+        document.getElementById("linkFeatureMobile").href = "#opini1";
+        document.getElementById("linkTimMobile").href = "#profil1";
+
+      }
+
+      if (mode === 2) {
+
+        // DESKTOP
+        document.getElementById("linkEditorial").href = "#editorial2";
+        document.getElementById("linkArtikel").href = "#artikel-utama2";
+        document.getElementById("linkFeature").href = "#opini2";
+        document.getElementById("linkTim").href = "#profil2";
+
+        // MOBILE
+        document.getElementById("linkEditorialMobile").href = "#editorial2";
+        document.getElementById("linkArtikelMobile").href = "#artikel-utama2";
+        document.getElementById("linkFeatureMobile").href = "#opini2";
+        document.getElementById("linkTimMobile").href = "#profil2";
+      }
+    }
   </script>
-  <!-- End Responsive Mobile -->
 </body>
 
 </html>
